@@ -3,11 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Cartographier une parcelle agricole avec un drone et un GPS : planification de la mission, collecte et traitement des données.">
+
+  <meta name="description"
+    content="Cartographier une parcelle agricole avec un drone et un GPS : planification de la mission, collecte et traitement des données.">
   <title>Cartographie — CartoDrone</title>
-  <link rel="stylesheet" href="../css/style.css">
-  <script src="../js/script.js" defer></script>
+  <link rel="stylesheet" href="../cartodrone/css/style.css">
+  <script src="../cartodrone/js/script.js" defer></script>
 </head>
 <body>
   <header>
@@ -26,18 +27,69 @@
   </header>
 
   <main>
-    <h1>Cartographie de la parcelle par drone</h1>
+    <section class="cartographie">
 
-    <!-- TODO :
-      Expliquez comment la parcelle a été cartographiée avec un drone et un GPS :
-      planification de la mission, collecte, traitement, carte obtenue et surface.
-      Ajoutez votre capsule vidéo et au moins un lien vers une ressource web fiable.
-      Le détail complet va dans docs/rapport-cartographie.md.
-    -->
+      <h1>Cartographie de la parcelle</h1>
+
+      <p>
+        La cartographie par drone et GPS permet de délimiter
+        une parcelle agricole, de déterminer sa superficie
+        et d'obtenir une représentation géographique du terrain.
+      </p>
+
+      <h2>Les étapes de la cartographie</h2>
+
+      <article>
+        <h3>1. Planification de la mission</h3>
+        <p>
+          Identification de la zone d'étude, préparation
+          du matériel et définition du plan de vol.
+        </p>
+      </article>
+
+      <article>
+        <h3>2. Collecte des données</h3>
+        <p>
+          Acquisition des images aériennes par drone
+          et relevé des coordonnées GPS de la parcelle.
+        </p>
+      </article>
+
+      <article>
+        <h3>3. Traitement des données</h3>
+        <p>
+          Assemblage des images aériennes, géoréférencement
+          et délimitation de la parcelle.
+        </p>
+      </article>
+
+      <article>
+        <h3>4. Carte obtenue</h3>
+        <img src="../cartodrone/images/terrainIMGDrone.jpg" alt="Image du terrain de la DFS">
+      </article>
+
+      <article>
+        <h3>5. Superficie de la parcelle</h3>
+        <p>Superficie : à compléter.</p>
+      </article>
+
+      <h2>Notre capsule vidéo</h2>
+
+      <video controls>
+        <source src="videos/cartographie.mp4" type="video/mp4">
+      </video>
+
+      <h2>Ressources complémentaires</h2>
+
+      <a href="https://docs.qgis.org/" target="_blank" rel="noopener noreferrer">
+        Documentation officielle de QGIS
+      </a>
+
+    </section>
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+    <p>CartoDrone · Brief 3 · Décembre 2026 · Alice AGBEKE </p>
   </footer>
 </body>
 </html>

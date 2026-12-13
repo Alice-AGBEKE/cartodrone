@@ -1,3 +1,451 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500;600;700&display=swap');
+
+/* Charte graphique et police*/
+
+:root {
+  --terracotta: #C75A3C;
+  --terracotta-fonce: #A6452D;
+  --terracotta-clair: #E9A489;
+
+  --bordeaux: #7A0E2E;
+  --bordeaux-fonce: #5B0A21;
+
+  --noir: #0B0B0B;
+  --ivoire: #FAF6F1;
+  --sable: #F2E3D8;
+  --beige: #E6D1C2;
+  --blanc: #FFFFFF;
+
+  --police: "Poppins", sans-serif;
+  --police-hero: "Playfair Display", serif;
+}
+
+/*Parametre universel*/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--police);
+  background-color: var(--ivoire);
+  color: var(--noir);
+}
+
+a {
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/*heaeder*/
+
+header {
+  background-color: var(--noir);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  min-height: 71px;
+}
+
+ /*logo*/
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--blanc);
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.logo img {
+  width: 60px;
+  height: auto;
+}
+
+.orange {
+  color: var(--terracotta);
+}
+
+/* navigation */
+
+nav>ul {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+nav a {
+  display: block;
+  color: var(--blanc);
+  font-size: 14px;
+  font-weight: 500;
+  padding: 8px 10px;
+  transition: background-color 0.3s ease;
+}
+
+nav a {
+  background-color: var(--bordeaux);
+  border-radius: 25px;
+}
+
+nav a:hover {
+  background-color: var(--bordeaux-fonce);
+  border-radius: 25px;
+}
+
+/* menu deroulant */
+
+.deroulant {
+  position: relative;
+}
+
+.sous-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 220px;
+  background-color: var(--noir);
+  padding: 10px;
+  border-radius: 8px;
+  z-index: 100;
+}
+
+.deroulant:hover .sous-menu,
+.deroulant:focus-within .sous-menu {
+  display: block;
+}
+
+.sous-menu a:hover {
+  background-color: var(--bordeaux);
+  border-radius: 5px;
+}
+
+/* menu hambeurger */
+
+.bouton-menu {
+  display: none;
+}
+
+/* dimension des images */
+
+.bouton-guide img {
+  width: 25px;
+  height: 25px;
+  object-fit: contain;
+}
+
+.a-propos>img {
+  width: 35%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.indicateur img {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+}
+
+.carte img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+
+/* hero */
+
+.hero {
+  width: 100%;
+  height: 350px;
+  background-image: linear-gradient(to right,
+      rgba(0, 0, 0, 0.75),
+      rgba(0, 0, 0, 0)), url("../images/banniere.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  align-items: center;
+  padding: 30px 60px;
+}
+
+
+.hero-texte {
+  width: 50%;
+  color: var(--blanc);
+}
+
+.hero h1 {
+  font-family: var(--police-hero);
+  font-size: 60px;
+  margin-bottom: 15px;
+}
+
+.hero h1 span {
+  color: var(--terracotta);
+}
+
+.hero p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.hero-boutons {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 15px;
+}
+
+.bouton-explorer {
+  display: inline-flex;
+  align-items: center;
+  background-color: var(--bordeaux);
+  color: var(--blanc);
+  padding: 12px 20px;
+  border-radius: 25px;
+  width: fit-content;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.bouton-guide {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background-color: var(--terracotta-fonce);
+  color: var(--blanc);
+  padding: 12px 20px;
+  border-radius: 25px;
+  width: fit-content;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.bouton-guide img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+
+/* a propos */
+
+.a-propos {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  padding: 40px 60px;
+  background-color: var(--sable);
+  flex-wrap: wrap;
+}
+
+
+
+.a-propos-texte {
+  flex: 1;
+}
+
+.a-propos-texte h2 {
+  color: var(--bordeaux);
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.a-propos-texte p {
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 10px;
+}
+
+
+.indicateurs {
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 25px 0;
+}
+
+.indicateur {
+  flex: 1;
+  text-align: center;
+  padding: 15px;
+}
+
+.indicateur img {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+}
+
+.indicateur h3 {
+  color: var(--bordeaux);
+  font-size: 40px;
+  font-weight: 700;
+}
+
+.indicateur p {
+  font-size: 14px;
+  color: var(--noir);
+}
+
+
+.indicateur:not(:last-child) {
+  border-right: 1px solid var(--terracotta);
+}
+
+
+/* ===== DOMAINES D'INTERVENTION ===== */
+
+.exploration {
+  padding: 50px 60px;
+  background-color: var(--ivoire);
+}
+
+.exploration h2 {
+  text-align: center;
+  color: var(--bordeaux);
+  font-size: 30px;
+  margin-bottom: 30px;
+}
+
+
+.cartes {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.carte {
+  background-color: var(--beige);
+  border-radius: 20px;
+  padding: 15px;
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  transition: 0.3s;
+}
+
+.carte h3 {
+  color: var(--bordeaux);
+  font-size: 20px;
+  margin: 15px 0;
+}
+
+.carte p {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.carte img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.carte a {
+  background-color: var(--bordeaux);
+  color: var(--blanc);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 22px;
+  margin-top: auto;
+}
+
+.carte a:hover {
+  background-color: var(--bordeaux-fonce);
+}
+
+
+.carte:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== FOOTER ===== */
+
+footer {
+  background-color: var(--noir);
+  color: var(--blanc);
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  border-top: 3px solid var(--terracotta);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 /* =========================================================
    CartoDrone — feuille de style (À ÉCRIRE)
    Une seule feuille pour toutes les pages.
