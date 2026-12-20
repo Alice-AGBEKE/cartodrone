@@ -1,14 +1,16 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Résultats et interprétation des analyses physico-chimiques du sol de la parcelle : pH, azote, phosphore, potassium, matière organique.">
+  <meta name="description"
+    content="Résultats et interprétation des analyses physico-chimiques du sol de la parcelle : pH, azote, phosphore, potassium, matière organique.">
   <title>Analyses du sol — CartoDrone</title>
   <link rel="stylesheet" href="../css/style.css">
   <script src="../js/script.js" defer></script>
 </head>
+
 <body>
   <header id="menu">
 
@@ -20,30 +22,482 @@
     <nav aria-label="Menu principal">
       <ul>
         <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html">Cartographie</a></li>
-        <li><a href="fosse.html">Fosse pédologique</a></li>
-        <li><a href="analyses.html" aria-current="page">Analyses du sol</a></li>
-        <li><a href="recommandation.html">Recommandation</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
-        <li><a href="contact.html">Contact</a></li>
+        <li><a href="../cartographie.html">Cartographie</a></li>
+        <li><a href="../fosse.html">Fosse pédologique</a></li>
+        <li><a href="../analyses.html" aria-current="page">Analyses du sol</a></li>
+        <li><a href="../recommandation.html">Recommandation</a></li>
+        <li><a href="../a-propos.html">À propos</a></li>
+        <li><a href="../contact.html">Contact</a></li>
       </ul>
     </nav>
   </header>
 
+  <main class="analyseSol">
+    <section class="Banniere">
+      <div class="texteBanniere">
+        <h1>Analyses du sol</h1>
+        <p>
+          Comprendre les propriétés physiques et chimique du sol pour évaluer sa fertilité et proposer des cultures
+          adaptées.
+        </p>
+      </div>
+    </section>
 
-  <main>
-    <h1>Analyses du sol</h1>
+    <section class="objectifAnalyse">
 
-    <!-- TODO :
-      Présentez les analyses physico-chimiques de vos échantillons (pH, azote,
-      phosphore, potassium, matière organique…) : méthode, résultats, interprétation.
-      Ajoutez au moins un lien vers une ressource web fiable.
-      Ces résultats sont aussi ceux de analyseSol dans js/donnees.js.
-    -->
+      <h2>Objectif des analyses</h2>
+
+      <p>
+        Évaluer les propriétés physiques et chimiques du sol,
+        identifier ses potentialités et ses contraintes
+        agronomiques.
+      </p>
+
+    </section>
+
+    <section class="methodologie">
+
+      <h2>Méthodologie : les étapes des analyses</h2>
+
+      <div class="etapesAnalyse">
+        <article>
+
+          <img src="../images/analyse/prelevement.png" alt="Prélèvement des échantillons de sol">
+
+          <h3>1. Prélèvement</h3>
+
+          <p>
+            Prélever un échantillon de chaque horizon.
+          </p>
+
+        </article>
+
+
+        <article>
+
+          <img src="../images/analyse/identification.png" alt="Identification des échantillons de sol">
+
+          <h3>2. Identification</h3>
+
+          <p>
+            Étiqueter les échantillons et noter
+            la profondeur.
+          </p>
+
+        </article>
+
+
+        <article>
+
+          <img src="../images/analyse/preparation.png" alt="Préparation et tamisage du sol">
+
+          <h3>3. Préparation</h3>
+
+          <p>
+            Sécher, désagréger et tamiser
+            les échantillons.
+          </p>
+
+        </article>
+
+        <article>
+
+          <img src="../images/analyse/analyses.png" alt="Analyse des échantillons au laboratoire">
+
+          <h3>4. Analyses</h3>
+
+          <p>
+            Mesurer les paramètres physico-chimiques.
+          </p>
+
+        </article>
+
+
+        <article>
+
+          <img src="../images/analyse/interpretation.png" alt="Interprétation des résultats des analyses">
+
+          <h3>5. Interprétation</h3>
+
+          <p>
+            Identifier les contraintes et les
+            cultures adaptées.
+          </p>
+
+        </article>
+
+      </div>
+
+    </section>
+
+    <div class="indicateursSol">
+      <section class="indicateursPhysiques">
+        <h2>Indicateurs physiques du sol</h2>
+
+        <div class="contenuPhysique">
+          <article>
+
+            <img src="../images/analyse/texture.png" alt="Texture du sol">
+
+            <h3>Texture</h3>
+
+            <p>
+              Proportions de sable, de limon
+              et d'argile.
+            </p>
+          </article>
+
+          <article>
+
+            <img src="../images/analyse/structure.png" alt="Structure du sol">
+
+            <h3>Structure</h3>
+
+            <p>
+              Organisation des particules
+              en agrégats.
+            </p>
+
+          </article>
+
+          <article>
+
+            <img src="../images/analyse/couleur.png" alt="Détermination de la couleur du sol">
+
+            <h3>Couleur</h3>
+
+            <p>
+              Renseigne sur la matière organique
+              et le drainage.
+            </p>
+
+          </article>
+
+          <article>
+
+            <img src="../images/analyse/infiltration.png" alt="Mesure de l'infiltration de l'eau">
+
+            <h3>Infiltration</h3>
+
+            <p>
+              Capacité du sol à laisser
+              pénétrer l'eau.
+            </p>
+
+          </article>
+
+        </div>
+
+      </section>
+      <section class="indicateursChimiques">
+
+        <h2>Indicateurs chimiques du sol</h2>
+
+        <div class="contenuChimique">
+
+          <!-- PH -->
+
+          <article>
+
+            <img src="../images/analyse/ph.png" alt="Mesure du pH du sol">
+
+            <h3>pH</h3>
+
+            <p>
+              Acidité ou alcalinité du sol.
+            </p>
+
+          </article>
+
+          <article>
+
+            <img src="../images/analyse/matiere-organique.png" alt="Matière organique du sol">
+
+            <h3>Matière organique</h3>
+
+            <p>
+              Teneur en matière organique.
+            </p>
+
+          </article>
+
+
+          <article>
+
+            <img src="../images/analyse/azote.png" alt="Analyse de l'azote du sol">
+
+            <h3>Azote (N)</h3>
+
+            <p>
+              Favorise la croissance végétative.
+            </p>
+
+          </article>
+
+          <article>
+
+            <img src="../images/analyse/phosphore.png" alt="Analyse du phosphore du sol">
+
+            <h3>Phosphore (P)</h3>
+
+            <p>
+              Favorise le développement racinaire.
+            </p>
+
+          </article>
+          <article>
+
+            <img src="../images/analyse/potassium.png" alt="Analyse du potassium du sol">
+
+            <h3>Potassium (K)</h3>
+
+            <p>
+              Contribue à la fructification
+              et à la résistance des plantes.
+            </p>
+
+          </article>
+
+          <article>
+
+            <img src="../images/analyse/conductivite.png" alt="Mesure de la conductivité électrique du sol">
+
+            <h3>Conductivité électrique</h3>
+
+            <p>
+              Indicateur de la salinité du sol.
+            </p>
+
+          </article>
+
+        </div>
+      </section>
+    </div>
+
+    <div class="analyseResultats">
+      <section class="capsuleVideo">
+
+        <h2>Capsule vidéo</h2>
+
+        <div class="contenuVideo">
+
+          <video controls poster="../images/analyse/capsule.png">
+
+            <source src="../videos/analyse.mp4" type="video/mp4">
+
+            Votre navigateur ne prend pas en charge
+            la lecture de cette vidéo.
+
+          </video>
+
+          <img src="../images/analyse/horizons.png" alt="Les différents horizons du sol A, B et C">
+
+        </div>
+
+      </section>
+      <section class="resultats">
+
+        <h2>Résultats des analyses (exemple)</h2>
+
+        <div class="contenuResultats">
+          <div class="tableauAnalyse">
+
+            <table>
+
+              <thead>
+
+                <tr>
+                  <th scope="col">Indicateur</th>
+                  <th scope="col">Horizon A</th>
+                  <th scope="col">Horizon B</th>
+                  <th scope="col">Horizon C</th>
+                </tr>
+
+              </thead>
+
+              <tbody>
+
+                <tr>
+                  <th scope="row">pH</th>
+                  <td>6,2</td>
+                  <td>5,5</td>
+                  <td>5,2</td>
+                </tr>
+
+                <tr>
+                  <th scope="row">MO (%)</th>
+                  <td>3,2</td>
+                  <td>1,5</td>
+                  <td>0,6</td>
+                </tr>
+
+                <tr>
+                  <th scope="row">Azote total (%)</th>
+                  <td>0,18</td>
+                  <td>0,09</td>
+                  <td>0,03</td>
+                </tr>
+
+                <tr>
+                  <th scope="row">P (mg/kg)</th>
+                  <td>25</td>
+                  <td>12</td>
+                  <td>5</td>
+                </tr>
+
+                <tr>
+                  <th scope="row">K (cmol/kg)</th>
+                  <td>0,45</td>
+                  <td>0,20</td>
+                  <td>0,10</td>
+                </tr>
+
+                <tr>
+                  <th scope="row">Argile (%)</th>
+                  <td>20</td>
+                  <td>35</td>
+                  <td>42</td>
+                </tr>
+
+                <tr>
+                  <th scope="row">Limon (%)</th>
+                  <td>30</td>
+                  <td>25</td>
+                  <td>18</td>
+                </tr>
+
+                <tr>
+                  <th scope="row">Sable (%)</th>
+                  <td>50</td>
+                  <td>40</td>
+                  <td>40</td>
+                </tr>
+
+              </tbody>
+
+            </table>
+
+          </div>
+
+          <div class="graphique">
+
+            <img src="../images/analyse/graphique.png"
+              alt="Matière organique selon les horizons : A 3,2 %, B 1,5 % et C 0,6 %">
+
+          </div>
+
+        </div>
+
+      </section>
+
+    </div>
+    <section class="interpretation">
+
+      <h2>Interprétation agronomique</h2>
+
+      <div class="contenuInterpretation">
+        <article class="potentialites">
+
+          <h3>Potentialités du sol</h3>
+
+          <p>
+            Matière organique présente en surface.
+          </p>
+
+          <p>
+            pH légèrement acide en surface.
+          </p>
+
+          <p>
+            Texture favorable à certaines cultures.
+          </p>
+
+        </article>
+
+        <article class="contraintes">
+
+          <h3>Contraintes identifiées</h3>
+
+          <p>
+            Acidité en profondeur.
+          </p>
+
+          <p>
+            Diminution de la matière organique.
+          </p>
+
+          <p>
+            Fertilité minérale à confirmer.
+          </p>
+
+        </article>
+        <article class="cultures">
+
+          <h3>Cultures envisageables</h3>
+
+          <div class="imagesCultures">
+            <div class="culture">
+
+              <img src="../images/analyse/mais.png" alt="Maïs">
+
+              <p>Maïs</p>
+
+            </div>
+
+            <div class="culture">
+
+              <img src="../images/analyse/arachide.png" alt="Arachide">
+
+              <p>Arachide</p>
+
+            </div>
+
+            <div class="culture">
+
+              <img src="../images/analyse/sorgho.png" alt="Sorgho">
+
+              <p>Sorgho</p>
+
+            </div>
+            <div class="culture">
+
+              <img src="../images/analyse/niebe.png" alt="Niébé">
+
+              <p>Niébé</p>
+
+            </div>
+          </div>
+
+        </article>
+
+      </div>
+
+    </section>
+
+    <div class="boutonRecommandation">
+
+    <a href="recommandation.html">
+        Découvrir les cultures adaptées et les recommandations
+    </a>
+
+</div>
+
+<div class="retourMenu">
+
+    <a href="../index.html">Retour à l'accueil</a>
+
+</div>
+
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+
+    <div class="logo">
+      <img src="../images/logo.png" alt="Logo CartoDrone">
+      <h2>Carto<span>Drone</span></h2>
+    </div>
+    <p>CartoDrone · Brief 3 · Décembre 2026 · Alice AGBEKE </p>
   </footer>
 </body>
+
 </html>

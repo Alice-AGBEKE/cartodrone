@@ -472,6 +472,7 @@ nav a[aria-current="page"] {
   padding: 35px;
   gap: 20px;
 }
+
 .presentationZone h2 {
   color: var(--bordeaux);
   font-size: 28px;
@@ -479,24 +480,28 @@ nav a[aria-current="page"] {
   text-align: center;
   margin-bottom: 20px;
 }
+
 .presentationZone p {
   font-size: 16px;
   color: var(--noir);
   line-height: 1.7;
   text-align: left;
 }
+
 .presentationZone ul {
   list-style: disc;
   padding-left: 25px;
 }
+
 .presentationZone li {
   font-size: 16px;
   margin-bottom: 7px;
   line-height: 1.5;
 }
+
 .presentationZone strong {
   font-weight: 700;
- }
+}
 
 
 
@@ -507,12 +512,13 @@ nav a[aria-current="page"] {
   align-items: center;
   background-color: var(--blanc);
 }
+
 .carteGPS img {
   width: 100%;
   height: auto;
   object-fit: contain;
   display: block;
- }
+}
 
 
 .retourMenu {
@@ -521,6 +527,7 @@ nav a[aria-current="page"] {
   background-color: var(--blanc);
   padding: 10px 40px 30px;
 }
+
 .retourMenu a {
   text-decoration: none;
   color: var(--bordeaux);
@@ -531,6 +538,7 @@ nav a[aria-current="page"] {
   font-size: 14px;
   font-weight: 600;
 }
+
 .retourMenu a:hover {
   background-color: var(--bordeaux);
   color: var(--blanc);
@@ -544,6 +552,7 @@ nav a[aria-current="page"] {
 .fosse {
   background-color: #f8f1ed;
 }
+
 .fosse .banniere {
   background-image: url(../images/fosseBani.jpg);
   background-size: cover;
@@ -554,11 +563,13 @@ nav a[aria-current="page"] {
   display: flex;
   align-items: center;
 }
+
 .fosse .texteBanniere {
   width: 80%;
-   background-color: transparent;
-   padding: 50px;
-  }
+  background-color: transparent;
+  padding: 50px;
+}
+
 .fosse .texteBanniere h1 {
   color: var(--blanc);
   font-size: 52px;
@@ -566,29 +577,33 @@ nav a[aria-current="page"] {
   line-height: 1.5;
   text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.4);
 }
+
 .etapeFosse {
-   padding: 40px 35px;
-   }
+  padding: 40px 35px;
+}
+
 .etapeFosse h2 {
-   color: var(--bordeaux);
-   font-size: 26px;
-   text-align: center;
-   margin-bottom: 35px;
-  }
+  color: var(--bordeaux);
+  font-size: 26px;
+  text-align: center;
+  margin-bottom: 35px;
+}
+
 .contenuEtape {
-    display: grid;
-    grid-template-columns: 30% 1fr;
-    align-items: center;
-    gap: 20px;
+  display: grid;
+  grid-template-columns: 30% 1fr;
+  align-items: center;
+  gap: 20px;
 }
 
 
 
 
- .listeEtape ul {
-   list-style: disc;
-   padding-left: 25px;
-  }
+.listeEtape ul {
+  list-style: disc;
+  padding-left: 25px;
+}
+
 .listeEtape li {
   font-size: 16px;
   line-height: 1.7;
@@ -596,32 +611,32 @@ nav a[aria-current="page"] {
 
 
 .imageFosse {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
 }
 
 .imageFosse article {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 10px;
-    min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
 }
 
 .imageFosse img {
-    width: 100%;
-    max-width: 250px;
-    height: 180px;
-    object-fit: cover;
-    border-radius: 10px;
+  width: 100%;
+  max-width: 250px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
 }
 
 .imageFosse h3 {
-    font-size: 14px;
-    font-weight: 500;
-    text-align: center;
-    color: var(--noir);
+  font-size: 14px;
+  font-weight: 500;
+  text-align: center;
+  color: var(--noir);
 }
 
 
@@ -632,6 +647,7 @@ nav a[aria-current="page"] {
   text-align: center;
   margin-bottom: 40px;
 }
+
 .contenuHorizon {
   display: grid;
   grid-template-columns: 1.2fr 0.7fr 1fr;
@@ -645,11 +661,13 @@ nav a[aria-current="page"] {
   flex-direction: column;
   gap: 5px;
 }
+
 .descriptionHorizon h3 {
   color: var(--noir);
   font-size: 16px;
   font-weight: 600;
 }
+
 .descriptionHorizon p {
   font-size: 15px;
   line-height: 1.5;
@@ -681,11 +699,13 @@ nav a[aria-current="page"] {
   gap: 15px;
   padding: 20px;
 }
+
 .liensUtiles h2 {
   color: var(--bordeaux);
   font-size: 26px;
   text-align: center;
 }
+
 .liensUtiles a {
   background-color: #d9d9d9;
   color: var(--noir);
@@ -694,6 +714,7 @@ nav a[aria-current="page"] {
   font-size: 18px;
   text-decoration: underline;
 }
+
 .liensUtiles a:hover {
   background-color: var(--bordeaux);
   color: var(--blanc);
@@ -706,6 +727,7 @@ nav a[aria-current="page"] {
   background-color: transparent;
   padding: 10px 40px 25px;
 }
+
 .fosse .retourMenu a {
   border: 2px solid var(--bordeaux);
   color: var(--bordeaux);
@@ -714,6 +736,7 @@ nav a[aria-current="page"] {
   padding: 10px 20px;
   font-weight: 600;
 }
+
 .fosse .retourMenu a:hover {
   background-color: var(--bordeaux);
   color: var(--blanc);
@@ -721,11 +744,440 @@ nav a[aria-current="page"] {
 
 
 
+/*ANALYSE DU SOL*/
+
+.analyseSol {
+  background-color: #faf3ef;
+}
+
+.analyseSol .Banniere {
+  background-image: url("../images/analyseBani.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  min-height: 360px;
+  display: flex;
+  align-items: center;
+}
+
+.analyseSol .texteBanniere {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 15px;
+  width: 65%;
+  padding: 60px 90px;
+  background-color: transparent;
+}
 
 
 
+.analyseSol .texteBanniere h1 {
+  font-size: 48px;
+  font-weight: 700;
+  color: var(--blanc);
+}
+
+
+.analyseSol .texteBanniere p {
+  font-size: 20px;
+  color: var(--blanc);
+  line-height: 1.6;
+}
+
+.objectifAnalyse {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  padding: 30px 70px 10px;
+}
+
+
+.objectifAnalyse h2 {
+  color: var(--bordeaux);
+  font-size: 28px;
+  text-align: left;
+}
+
+.objectifAnalyse p {
+  font-size: 16px;
+  max-width: 600px;
+}
+
+.methodologie {
+  padding: 10px 30px 40px;
+}
+
+
+.methodologie h2 {
+  color: var(--bordeaux);
+  font-size: 30px;
+  text-align: left;
+  margin-left: 40px;
+  margin-bottom: 40px;
+}
+
+
+.etapesAnalyse {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+}
 
 
 
+.etapesAnalyse article {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.etapesAnalyse img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 15px;
+  display: block;
+}
+
+.etapesAnalyse h3 {
+  color: var(--bordeaux);
+  font-size: 17px;
+  font-weight: 700;
+  margin-top: 15px;
+  padding: 0 10px;
+}
+
+
+.etapesAnalyse p {
+  font-size: 14px;
+  line-height: 1.5;
+  padding: 0 10px;
+}
+
+
+.indicateursSol {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  gap: 35px;
+  padding: 30px;
+}
+
+
+.indicateursPhysiques {
+  background-color: #f5e2dc;
+  border-radius: 15px;
+  padding: 20px;
+  min-width: 0;
+}
+
+.indicateursPhysiques h2 {
+  color: var(--bordeaux);
+  font-size: 26px;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.contenuPhysique {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+
+
+.indicateursChimiques {
+  background-color: #f2e4d9;
+  border-radius: 15px;
+  padding: 20px;
+  min-width: 0;
+}
+
+
+
+.indicateursChimiques h2 {
+  color: var(--bordeaux);
+  font-size: 26px;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+
+.contenuChimique {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.indicateursSol article {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+
+.indicateursSol img {
+  width: 100%;
+  height: 145px;
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+}
+
+
+.indicateursSol h3 {
+  color: var(--bordeaux);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.indicateursSol p {
+  color: var(--noir);
+  font-size: 13px;
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+
+.analyseResultats {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  gap: 30px;
+  padding: 35px 30px;
+}
+
+
+.analyseResultats h2 {
+  color: var(--bordeaux);
+  font-size: 26px;
+  text-align: left;
+  margin-bottom: 25px;
+}
+
+
+capsuleVideo {
+  min-width: 0;
+}
+
+.contenuVideo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.contenuVideo video {
+  width: 100%;
+  height: 320px;
+  object-fit: contain;
+  border-radius: 12px;
+  background-color: var(--noir);
+  display: block;
+}
+
+.contenuVideo img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+}
+
+.resultats {
+    min-width: 0;
+}
+
+.contenuResultats {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 20px;
+    align-items: center;
+}
+
+
+
+.tableauAnalyse {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.tableauAnalyse table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    font-size: 13px;
+}
+.tableauAnalyse thead {
+    background-color: var(--bordeaux);
+    color: var(--blanc);
+}
+
+.tableauAnalyse th {
+    padding: 10px 6px;
+    font-weight: 600;
+}
+
+.tableauAnalyse td {
+    padding: 10px 6px;
+}
+
+.tableauAnalyse tbody th {
+    text-align: left;
+    font-weight: 500;
+}
+
+.tableauAnalyse tbody tr:nth-child(odd) {
+    background-color: var(--blanc);
+}
+
+.tableauAnalyse tbody tr:nth-child(even) {
+    background-color: #f2e4d9;
+}
+
+.tableauAnalyse tbody tr:hover {
+    background-color: #efc2c2;
+}
+
+
+.graphique {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 0;
+}
+
+.graphique img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
+
+
+.interpretation {
+    padding: 30px;
+}
+
+.interpretation h2 {
+    color: var(--bordeaux);
+    font-size: 28px;
+    text-align: left;
+    margin-bottom: 25px;
+}
+
+.contenuInterpretation {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.contenuInterpretation article {
+    padding: 20px;
+    border-radius: 12px;
+    min-width: 0;
+}
+
+.contenuInterpretation h3 {
+    color: var(--bordeaux);
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.contenuInterpretation p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.potentialites {
+    background-color: #e8eee1;
+}
+
+.contraintes {
+    background-color: #f5e2dc;
+}
+.cultures {
+    background-color: #f8edcf;
+}
+
+.cultures h3 {
+    text-align: center;
+}
+
+.imagesCultures {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.culture {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    min-width: 0;
+}
+
+.culture img {
+    width: 100%;
+    max-width: 80px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.culture p {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--bordeaux);
+    text-align: center;
+}
+
+.boutonRecommandation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+}
+
+.boutonRecommandation a {
+    background-color: var(--bordeaux);
+    color: var(--blanc);
+    font-size: 15px;
+    font-weight: 600;
+    padding: 15px 50px;
+    border-radius: 30px;
+    text-decoration: none;
+    text-align: center;
+}
+
+.boutonRecommandation a:hover {
+    background-color: var(--terracotta);
+}
+
+
+
+.analyseSol .retourMenu {
+    display: flex;
+    justify-content: flex-end;
+    background-color: transparent;
+    padding: 10px 35px 25px;
+}
+
+.analyseSol .retourMenu a {
+    background-color: var(--blanc);
+    color: var(--bordeaux);
+    border: 2px solid var(--bordeaux);
+    border-radius: 25px;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.analyseSol .retourMenu a:hover {
+    background-color: var(--bordeaux);
+    color: var(--blanc);
+}
 
 
