@@ -1,21 +1,27 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <meta name="description"
     content="Cartographier une parcelle agricole avec un drone et un GPS : planification de la mission, collecte et traitement des données.">
-  <title>Cartographie — CartoDrone</title>
-  <link rel="stylesheet" href="../cartodrone/css/style.css">
-  <script src="../cartodrone/js/script.js" defer></script>
+  <title>Cartographie - CartoDrone</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="js/script.js" defer></script>
 </head>
+
 <body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
+  <header id="menu">
+    <div class="logo">
+      <img src="../images/logo.png" alt="Logo CartoDrone">
+      <h2>Carto<span>Drone</span></h2>
+    </div>
+
+    <nav class="Menu">
       <ul>
-        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="index.html">Accueil</a></li>
         <li><a href="cartographie.html" aria-current="page">Cartographie</a></li>
         <li><a href="fosse.html">Fosse pédologique</a></li>
         <li><a href="analyses.html">Analyses du sol</a></li>
@@ -26,70 +32,162 @@
     </nav>
   </header>
 
-  <main>
-    <section class="cartographie">
+  <main class="cartographie">
 
-      <h1>Cartographie de la parcelle</h1>
+    <section class="banniere">
 
-      <p>
-        La cartographie par drone et GPS permet de délimiter
-        une parcelle agricole, de déterminer sa superficie
-        et d'obtenir une représentation géographique du terrain.
-      </p>
+      <div class="texteBanniere">
+
+        <h1>Cartographie de la parcelle</h1>
+
+        <p>
+          Decouvrez comment les drones, et les GPS permettent de
+          délimiter, mésurer et cartographier les parcelles agricoles
+        </p>
+      </div>
+    </section>
+
+
+    <section class="etapeCartographie">
 
       <h2>Les étapes de la cartographie</h2>
 
-      <article>
-        <h3>1. Planification de la mission</h3>
+
+
+      <article class="Preparation">
+        <img src="../images/PréparationDrone.png" alt="Preparation de la mission">
+
+        <h3>1. Préparation de la mission</h3>
         <p>
-          Identification de la zone d'étude, préparation
-          du matériel et définition du plan de vol.
+          Définir les objectifs et préparer le matériel.
         </p>
       </article>
 
-      <article>
-        <h3>2. Collecte des données</h3>
+
+
+      <article class="planification">
+        <img src="../images/PlanificationDrone.png" alt="Planification de la mission de cartographie">
+
+        <h3>2.Délimiter la parcelle au GPS </h3>
         <p>
-          Acquisition des images aériennes par drone
-          et relevé des coordonnées GPS de la parcelle.
+          Identifier et délimiter la parcelle avec les coordonnées GPS.
         </p>
       </article>
 
-      <article>
-        <h3>3. Traitement des données</h3>
-        <p>
-          Assemblage des images aériennes, géoréférencement
-          et délimitation de la parcelle.
-        </p>
+
+
+      <article class="plan2vol">
+        <img src="../images/delimitation.png" alt="delimitation de la parcelle à cartographier">
+        <h3>3. Plan de vol</h3>
+        <p> Définir la zone à cartographier.</p>
       </article>
 
-      <article>
-        <h3>4. Carte obtenue</h3>
-        <img src="../cartodrone/images/terrainIMGDrone.jpg" alt="Image du terrain de la DFS">
+
+
+      <article class="Parametrage">
+        <img src="../images/traitementData.png" alt="Paramétragen et configuration des commandes">
+        <h3>4. Parametrage du drone</h3>
+        <p>Configurer les paramètres de la mission.</p>
       </article>
 
-      <article>
-        <h3>5. Superficie de la parcelle</h3>
-        <p>Superficie : à compléter.</p>
+
+
+      <article class="Acquisition">
+        <img src="../images/acquisition.png" alt="Acquisition des images aériennes par drone">
+        <h3>5. Acquisition</h3>
+        <p>Collecter les images aériennes par drone.</p>
       </article>
 
-      <h2>Notre capsule vidéo</h2>
 
-      <video controls>
-        <source src="videos/cartographie.mp4" type="video/mp4">
-      </video>
 
-      <h2>Ressources complémentaires</h2>
-
-      <a href="https://docs.qgis.org/" target="_blank" rel="noopener noreferrer">
-        Documentation officielle de QGIS
-      </a>
+      <article class="traitement">
+        <img src="../images/traitementData.png" alt="Traitement des données cartographiques">
+        <h3>Traitement des données</h3>
+        <p>Traiter les données et produire la carte.</p>
+      </article>
 
     </section>
+    <section class="zoneEtude">
+
+      <div class="presentationZone">
+
+        <h2>Présentation de la zone d'étude</h2>
+
+        <p>
+          La zone d'étude se situe au sein de l'Institut
+          National Polytechnique Félix Houphouët-Boigny
+          (INP-HB), sur le site Nord de Yamoussoukro,
+          en Côte d'Ivoire. La cartographie permet de
+          localiser le site, de visualiser son environnement
+          et de préparer la délimitation des surfaces agricoles.
+        </p>
+
+        <ul>
+
+          <li>
+            <strong>Localisation :</strong>
+            INP-HB Nord, Yamoussoukro
+          </li>
+
+          <li>
+            <strong>Latitude :</strong>
+            6.889038° N
+          </li>
+
+          <li>
+            <strong>Longitude :</strong>
+            5.225745° O
+          </li>
+
+          <li>
+            <strong>Superficie :</strong>
+
+          </li>
+
+          <li>
+            <strong>Périmètre :</strong>
+
+          </li>
+
+          <li>
+            <strong>Source :</strong>
+            OpenStreetMap
+          </li>
+
+        </ul>
+      </div>
+
+
+      <div class="carteGPS">
+        <img src="../images/Carteinpnord.png" alt="Carte de localisation du campus INP-HB Nord à Yamoussoukro">
+      </div>
+
+    </section>
+
+    <div class="retourMenu">
+
+      <a href="#menu">Retour au menu</a>
+
+    </div>
+
   </main>
 
+
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · Alice AGBEKE </p>
+
+    <div class="logo">
+      <img src="../images/logo.png" alt="Logo CartoDrone">
+      <h2>Carto<span>Drone</span></h2>
+    </div>
+
+    <p>Brief 03</p>
+
+    <p>Décembre 2026</p>
+
+    <p>Alice AGBEKE</p>
+
   </footer>
+
 </body>
+
 </html>

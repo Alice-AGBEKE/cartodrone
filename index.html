@@ -1,88 +1,52 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description"
-    content="CartoDrone : cartographie par drone d'une parcelle, fosse pédologique, analyses du sol et outil de recommandation de cultures.">
-  <title>Accueil — CartoDrone</title>
-  <link rel="stylesheet" href="../cartodrone/css/style.css">
-  <script src="../cartodrone/js/script.js" defer></script>
+    content="CartoDrone: cartographie par drone d'une parcelle, fosse pédologique, analyses du sol et outil de recommandation de cultures">
+  <title>Accueil - CartoDrone</title>
+  <script src="js/script.js" defer></script>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 
-<!--Barre de navigation-->
-
 <body>
+
+
   <header>
 
-    <a href="index.html" class="logo">
-      <img src="images/logo.png" alt="Le logo de cartoDrone">
-      <span>Carto<span class="orange">Drone</span></span>
-    </a>
+    <div class="logo">
+      <img src="images/logo.png" alt="Logo CartoDrone">
+      <h2>Carto<span>Drone</span></h2>
+    </div>
 
-    <button class="bouton-menu" id="bouton-menu">
-      ☰
-    </button>
 
-    <nav id="menu-principal">
+    <nav>
+      <ul class="menu">
 
-      <ul>
-
-        <!-- Accueil -->
-
-        <li class="deroulant">
-          <a href="index.html">Accueil ▾</a>
-
-          <ul class="sous-menu">
-            <li><a href="index.html#presentation">Présentation</a></li>
-            <li><a href="index.html#domaines">Domaines d'intervention</a></li>
-          </ul>
+        <li class="menuAccueil">
+          <a href="index.html" class="actif">Accueil ▾</a>
         </li>
 
-        <!-- Cartographie -->
-
-        <li class="deroulant">
-          <a href="pages/cartographie.html">Cartographie ▾</a>
-
-          <ul class="sous-menu">
-            <li><a href="pages/cartographie.html#gps">GPS</a></li>
-            <li><a href="pages/cartographie.html#drone">Drone</a></li>
-            <li><a href="pages/cartographie.html#resultats">Résultats</a></li>
-          </ul>
+        <li>
+          <a href="pages/cartographie.html">Cartographie</a>
         </li>
 
-        <!-- Fosse pédologique -->
-
-        <li class="deroulant">
-          <a href="pages/fosse.html">Fosse pédologique ▾</a>
-
-          <ul class="sous-menu">
-            <li><a href="pages/fosse.html#realisation">Réalisation de la fosse</a></li>
-            <li><a href="pages/fosse.html#horizons">Horizons pédologiques</a></li>
-            <li><a href="pages/fosse.html#profil">Profil du sol</a></li>
-          </ul>
+        <li>
+          <a href="pages/fosse.html">Pédologie</a>
         </li>
 
-        <!-- Analyses du sol -->
-
-        <li class="deroulant">
-          <a href="pages/analyses.html">Analyses du sol ▾</a>
-
-          <ul class="sous-menu">
-            <li><a href="pages/analyses.html#physique">Analyse physique</a></li>
-            <li><a href="pages/analyses.html#chimique">Analyse chimique</a></li>
-            <li><a href="pages/analyses.html#resultats">Résultats</a></li>
-          </ul>
+        <li>
+          <a href="pages/analyses.html"> Analyse du sol</a>
         </li>
-
-        <!-- Autres liens -->
 
         <li>
           <a href="pages/recommandation.html">Recommandation</a>
         </li>
 
         <li>
-          <a href="pages/a-propos.html">À propos</a>
+          <a href="pages/a-propos.html"> À propos </a>
         </li>
 
         <li>
@@ -90,21 +54,15 @@
         </li>
 
       </ul>
-
     </nav>
 
   </header>
 
+  <main class="content">
 
-  <!--- Corps de la page -->
+    <section class="banniere">
 
-  <main>
-
-    <!--Banniere-->
-
-    <section class="hero">
-
-      <div class="hero-texte">
+      <div class="texteBanniere">
 
         <h1>Carto<span>Drone</span></h1>
 
@@ -114,120 +72,176 @@
           des recommandations culturales adaptées.
         </p>
 
-        <div class="hero-boutons">
+        <div class="boutonsBanniere">
 
-          <a href="../cartodrone/pages/cartographie.html" class="bouton-explorer">
-            Explorer la parcelle →
-          </a>
+          <a href="pages/cartographie.html" class="btnExplorer">xplorer la parcelle → </a>
 
-          <a href="pages/a-propos.html" class="bouton-guide">
-            <img src="../cartodrone/images/cahier.png" alt="icone de livre">
-            Guide utilisateur
-          </a>
+          <a href="domaines" class="btnGuide">
+            <img src="images/cahier.png" alt="">Guide utilisateur</a>
+        </div>
 
+
+
+        <div class="traits">
+          <span class="traitActif"></span>
+          <span></span>
+          <span></span>
         </div>
 
       </div>
 
     </section>
 
-    <!--A propos-->
 
-    <section class="a-propos" id="presentation">
+    <section class="apropos" id="presentation">
 
-      <img src="../cartodrone/images/apropos.jpg" alt="Profil pédologique présentant les différents horizons du sol">
+      <div class="imageSol">
+        <img src="images/apropos.jpg" alt="Les différents horizons du sol">
+      </div>
 
-      <div class="a-propos-texte">
+      <div class="texteApropos">
 
         <h2>À propos de CartoDrone</h2>
 
         <p>
-          CartoDrone est un outil pédagogique destiné aux
-          apprenants en agronomie et aux agriculteurs.
-        </p>
-
-        <p>
-          Il permet de comprendre la cartographie par drone
-          et GPS, l'étude des horizons pédologiques,
-          les analyses physico-chimiques du sol afin de fournir
-          aux agriculteurs des informations fiables pour une meilleure prise de décision.
+          CartoDrone est un outil pédagogique destiné
+          aux apprenants en agronomie et aux agriculteurs.
+          Il permet de comprendre la cartographie par
+          drone et GPS, l'étude des horizons pédologiques,
+          les analyses physico-chimiques du sol afin de
+          fournir aux agriculteurs des informations fiables
+          pour une meilleure prise de décision.
         </p>
 
       </div>
 
-      <div class="indicateurs">
-
-        <article class="indicateur">
-          <img src="../cartodrone/images/carte.png" alt="Icone de position">
-          <h3>06</h3>
-          <p>Étapes de cartographie</p>
-        </article>
-
-        <article class="indicateur">
-          <img src="../cartodrone/images/lol.png" alt="Icone de laboratoire">
-          <h3>10</h3>
-          <p>Paramètres du sol</p>
-        </article>
-
-        <article class="indicateur">
-          <img src="../cartodrone/images/loupe.png" alt="Icone de loupe">
-          <h3>01</h3>
-          <p>Diagnostic agronomique</p>
-        </article>
-
-      </div>
     </section>
 
-    <!--Nos domaines d'interventions-->
+    <section class="statistiques" aria-label="Chiffres clés">
 
-    <section class="exploration" id="domaines">
+      <div class="statistique">
+
+        <img src="images/carte.png" alt="Localisation GPS">
+
+        <h3>06</h3>
+
+        <p>Étapes de cartographie</p>
+
+      </div>
+
+      <div class="statistique">
+
+        <img src="images/lol.png" alt="Matériel de laboratoire">
+
+        <h3>10</h3>
+
+        <p>Paramètres du sol analysés</p>
+
+      </div>
+
+      <div class="statistique">
+
+        <img src="images/loupe.png" alt="Loupe">
+
+        <h3>01</h3>
+
+        <p>Diagnostic personnalisé</p>
+
+      </div>
+
+    </section>
+
+
+
+    <section class="domaines" id="domaines">
 
       <h2>Nos domaines d'intervention</h2>
 
       <div class="cartes">
 
+
+
         <article class="carte">
-          <img src="../cartodrone/images/carto.png" alt="Vue aérienne d'une parcelle cartographiée">
+
+          <div class="imageCarte">
+            <img src="images/carto.png" alt="Cartographie d'une parcelle agricole">
+          </div>
 
           <h3>Cartographie</h3>
 
-          <p>Découvrez la cartographie des parcelles
-            agricoles par drone et GPS.</p>
+          <p>
+            Découvrez la cartographie des parcelles
+            agricoles par drone et GPS.
+          </p>
 
-          <a href="../cartodrone/pages/cartographie.html">→</a>
+          <a href="pages/cartographie.html" class="fleche" aria-label="Découvrir la cartographie">
+            →
+          </a>
+
         </article>
 
+
+
+
         <article class="carte">
-          <img src="../cartodrone/images/pedologie.png" alt="Profil des horizons pédologiques">
+
+          <div class="imageCarte">
+            <img src="images/pedologie.png" alt="Profil pédologique du sol">
+          </div>
 
           <h3>Pédologie</h3>
 
-          <p>Découvrez les horizons du sol et les
-            étapes de réalisation d'une fosse pédologique.</p>
+          <p>
+            Découvrez les horizons du sol et les
+            étapes de réalisation d'une fosse pédologique.
+          </p>
 
-          <a href="../cartodrone/pages/fosse.html" >→</a>
+          <a href="pages/fosse.html" class="fleche" aria-label="Découvrir la pédologie">
+            →
+          </a>
+
         </article>
 
+
+
         <article class="carte">
-          <img src="../cartodrone/images/Analyse.png" alt="Analyse d'un échantillon de sol en laboratoire">
+
+          <div class="imageCarte">
+            <img src="images/Analyse.png" alt="Analyse du sol au laboratoire">
+          </div>
 
           <h3>Analyse du sol</h3>
 
-          <p>Comprenez les propriétés physiques
-            et chimiques du sol.</p>
+          <p>
+            Comprenez les propriétés physiques
+            et chimiques du sol.
+          </p>
 
-          <a href="../cartodrone/pages/analyses.html" >→</a>
+          <a href="pages/analyses.html" class="fleche" aria-label="Découvrir les analyses du sol">
+            →
+          </a>
+
         </article>
 
+
+
         <article class="carte">
-          <img src="../cartodrone/images/recommandation.png" alt="Jeune plant et fertilisation du sol">
+
+          <div class="imageCarte">
+            <img src="images/recommandation.png" alt="Jeunes plantes en croissance">
+          </div>
 
           <h3>Recommandations</h3>
 
-          <p>Identifiez les cultures adaptées au sol
-            et leurs besoins en fertilisation.</p>
+          <p>
+            Identifiez les cultures adaptées au sol
+            et leurs besoins en fertilisation.
+          </p>
 
-          <a href="../cartodrone/pages/recommandation.html">→</a>
+          <a href="pages/recommandation.html" class="fleche" aria-label="Découvrir les recommandations">
+            →
+          </a>
+
         </article>
 
       </div>
@@ -236,10 +250,22 @@
 
   </main>
 
-  <!--- pied de page --->
+
+
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · Alice AGBEKE </p>
+
+    <div class="logo">
+      <img src="images/logo.png" alt="Logo CartoDrone">
+      <h2>Carto<span>Drone</span></h2>
+    </div>
+
+    <p>Brief 03</p>
+
+    <p>Décembre 2026</p>
+
+    <p>Alice AGBEKE</p>
+
   </footer>
 </body>
 
