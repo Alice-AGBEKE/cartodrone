@@ -1,10 +1,11 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Choisissez une culture : l'outil indique si elle peut réussir sur ce sol et quelles quantités d'éléments ajouter.">
+  <meta name="description"
+    content="Choisissez une culture : l'outil indique si elle peut réussir sur ce sol et quelles quantités d'éléments ajouter.">
   <title>Recommandation — CartoDrone</title>
   <link rel="stylesheet" href="../css/style.css">
   <script src="../js/donnees.js" defer></script>
@@ -13,7 +14,7 @@
 
 <body>
 
-  <header class="recommandation">
+  <header id="menu">
 
     <div class="logo">
       <img src="../images/logo.png" alt="Logo CartoDrone">
@@ -33,20 +34,352 @@
     </nav>
   </header>
 
-  <main>
-    <h1>Outil de recommandation de cultures</h1>
+  <main class="recommandation">
+    <div class="banniereRecommandation">
 
-    <!-- TODO :
-      L'utilisateur choisit une culture. La page lui indique :
-      - si la culture peut réussir ou non dans les conditions actuelles du sol ;
-      - les quantités de chaque élément à ajouter (par hectare et pour la parcelle).
-      Les données sont dans js/donnees.js (chargé avant script.js, voir le <head>),
-      la logique dans js/script.js, section OUTIL DE RECOMMANDATION.
-    -->
+      <img src="../images/recommandationmais.png" alt="Outil de recommandation de cultures">
+
+    </div>
+
+
+
+    <section class="choixCulture" id="choixCulture">
+
+      <h1>Quelle culture souhaitez-vous planter ?</h1>
+
+      <form id="formCulture">
+
+        <div class="listeCultures">
+
+
+
+          <label class="carteCulture">
+
+            <input type="radio" name="culture" value="arachide" required>
+
+            <img src="../images/analyse/arachide.png" alt="Arachide">
+
+            <span>Arachide</span>
+
+          </label>
+
+
+
+
+          <label class="carteCulture">
+
+            <input type="radio" name="culture" value="mais" checked>
+
+            <img src="../images/analyse/Recommais.png" alt="Mais">
+
+            <span>Maïs</span>
+
+          </label>
+
+
+
+          <label class="carteCulture">
+
+            <input type="radio" name="culture" value="sorgho">
+
+            <img src="../images/analyse/Recommsorgho.png" alt="Sorgho">
+
+            <span>Sorgho</span>
+
+          </label>
+
+
+
+
+          <label class="carteCulture">
+
+            <input type="radio" name="culture" value="niebe">
+
+            <img src="../images/analyse/recommniebe.png" alt="Niebe">
+
+            <span>Niébé</span>
+
+          </label>
+
+
+
+          <label class="carteCulture">
+
+            <input type="radio" name="culture" value="manioc">
+
+            <img src="../images/analyse/manioc.png" alt="Manioc">
+
+            <span>Manioc</span>
+
+          </label>
+
+
+        </div>
+
+
+        <button type="submit" class="btnAnalyser">
+          Analyser la compatibilité
+        </button>
+
+      </form>
+
+      <p id="message" role="status"></p>
+
+    </section>
+
+
+    <div class="resultatRecommandation" id="resultats" hidden>
+
+
+
+
+      <section class="infoCulture">
+
+        <div class="titreCulture">
+
+          <h2>
+            <span id="nomCulture"></span>
+            •
+            <span id="nomScientifique"></span>
+          </h2>
+
+          <p class="simulation">
+            Simulation pédagogique
+          </p>
+
+        </div>
+
+        <p class="rendement">
+
+          Rendement visé :
+
+          <strong id="rendementVise"></strong> t/ha
+
+          •
+
+          Superficie de la parcelle :
+
+          <strong id="surfaceHa"></strong> ha
+
+        </p>
+
+      </section>
+
+
+      <section class="compatibilite">
+
+        <h2>1. Compatibilité du sol</h2>
+
+        <div class="tableauCompatibilite">
+
+          <table>
+
+            <thead>
+
+              <tr>
+                <th scope="col">Critère</th>
+                <th scope="col">Sol analysé</th>
+                <th scope="col">Besoin de la culture</th>
+                <th scope="col">Diagnostic</th>
+              </tr>
+
+            </thead>
+
+            <tbody>
+
+
+
+              <tr>
+                <th scope="row">pH</th>
+                <td id="phSol"></td>
+                <td id="phCulture"></td>
+                <td id="diagnosticPh"></td>
+              </tr>
+
+
+
+
+              <tr>
+                <th scope="row">Texture</th>
+                <td id="textureSol"></td>
+                <td id="textureCulture"></td>
+                <td id="diagnosticTexture"></td>
+              </tr>
+
+
+
+
+              <tr>
+                <th scope="row">Matière organique (%)</th>
+                <td id="matiereSol"></td>
+                <td id="matiereCulture"></td>
+                <td id="diagnosticMatiere"></td>
+              </tr>
+
+            </tbody>
+
+          </table>
+
+        </div>
+
+
+
+
+        <div class="diagnosticGeneral" id="diagnosticGeneral">
+
+          <h3 id="titreDiagnostic"></h3>
+
+          <p id="texteDiagnostic"></p>
+
+        </div>
+
+      </section>
+
+
+
+
+
+      <section class="apports">
+
+        <h2>2. Apports théoriques à prévoir</h2>
+
+        <div class="tableauApports">
+
+          <table>
+
+            <thead>
+
+              <tr>
+                <th scope="col">Élément</th>
+                <th scope="col">Sol (kg/ha)</th>
+                <th scope="col">Besoin (kg/ha)</th>
+                <th scope="col">Déficit (kg/ha)</th>
+                <th scope="col" id="totalSurface">
+                  Total parcelle (kg)
+                </th>
+              </tr>
+
+            </thead>
+
+            <tbody>
+
+
+
+              <tr>
+
+                <th scope="row">Azote (N)</th>
+
+                <td id="azoteSol"></td>
+                <td id="azoteBesoin"></td>
+                <td id="azoteDeficit"></td>
+                <td id="azoteTotal" class="totalApport"></td>
+
+              </tr>
+
+
+
+
+              <tr>
+
+                <th scope="row">
+                  Phosphore (P<sub>2</sub>O<sub>5</sub>)
+                </th>
+
+                <td id="phosphoreSol"></td>
+                <td id="phosphoreBesoin"></td>
+                <td id="phosphoreDeficit"></td>
+                <td id="phosphoreTotal" class="totalApport"></td>
+
+              </tr>
+
+
+
+
+              <tr>
+
+                <th scope="row">
+                  Potassium (K<sub>2</sub>O)
+                </th>
+
+                <td id="potassiumSol"></td>
+                <td id="potassiumBesoin"></td>
+                <td id="potassiumDeficit"></td>
+                <td id="potassiumTotal" class="totalApport"></td>
+
+              </tr>
+
+
+
+
+              <tr>
+
+                <th scope="row">Matière organique</th>
+
+                <td id="moSol"></td>
+                <td id="moBesoin"></td>
+                <td id="moDeficit"></td>
+                <td id="moTotal" class="totalApport"></td>
+
+              </tr>
+
+            </tbody>
+
+          </table>
+
+        </div>
+
+
+
+
+        <p class="information">
+          Ces résultats constituent une estimation pédagogique.
+          Ils ne remplacent pas une prescription de fertilisation
+          réalisée par un spécialiste.
+        </p>
+
+        <p class="source">
+          <strong>Source des données :</strong>
+          <span id="sourceCulture"></span>
+        </p>
+
+      </section>
+
+
+
+
+
+      <div class="autreCulture">
+
+        <a href="#choixCulture" class="btnAutreCulture">
+          Tester une autre culture
+        </a>
+
+      </div>
+
+    </div>
+
+    <div class="retourMenu">
+      <a href="../index.html">Retour à l'accueil</a>
+    </div>
+
   </main>
 
+
+
+
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+    <div class="logo"></div>
+    <img src="images/logo.png" alt="Logo CartoDrone">
+      <h2>Carto<span>Drone</span></h2>
+    </div>
+
+    <p>Brief 03</p>
+
+    <p>Décembre 2026</p>
+
+    <p>Alice AGBEKE</p>
+
   </footer>
 </body>
+
 </html>

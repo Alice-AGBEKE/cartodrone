@@ -57,12 +57,12 @@ Cochez au fur et à mesure : `[ ]` devient `[x]`.
 
 ### Contenu
 
-- [ ] Une page d'accueil qui présente le projet et son intérêt
-- [ ] Un menu simple pour choisir une catégorie : **cartographie**, **réalisation de la fosse**, **analyses du sol**
-- [ ] Pour chaque catégorie : une petite explication **et** un lien vers une ressource web appropriée
-- [ ] Des capsules vidéo **réalisées par vous-même**
-- [ ] Une page « À propos » et une page « Contact »
-- [ ] Des informations biologiques **exactes** et des images de qualité (c'est évalué)
+- [x] Une page d'accueil qui présente le projet et son intérêt
+- [x] Un menu simple pour choisir une catégorie : **cartographie**, **réalisation de la fosse**, **analyses du sol**
+- [x] Pour chaque catégorie : une petite explication **et** un lien vers une ressource web appropriée
+- [x] Des capsules vidéo **réalisées par vous-même**
+- [x] Une page « À propos » et une page « Contact »
+- [x] Des informations biologiques **exactes** et des images de qualité (c'est évalué)
 
 ### Outil de recommandation
 
