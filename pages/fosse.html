@@ -1,17 +1,26 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Réaliser une fosse pédologique et lire les horizons du sol : méthode, observations et photos de terrain.">
+  <meta name="description"
+    content="Réaliser une fosse pédologique et lire les horizons du sol : méthode, observations et photos de terrain.">
   <title>Fosse pédologique — CartoDrone</title>
   <link rel="stylesheet" href="../css/style.css">
   <script src="../js/script.js" defer></script>
 </head>
+
+
 <body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
+  <header id="menu">
+
+    <div class="logo">
+      <img src="../images/logo.png" alt="Logo CartoDrone">
+      <h2>Carto<span>Drone</span></h2>
+    </div>
+
     <nav aria-label="Menu principal">
       <ul>
         <li><a href="../index.html">Accueil</a></li>
@@ -25,19 +34,164 @@
     </nav>
   </header>
 
-  <main>
-    <h1>La fosse pédologique</h1>
+  <main class="fosse">
+    <section class="banniere">
+      <div class="texteBanniere">
+        <h1>Réalisation d'une fosse pédologique et analyse des horizons du sol </h1>
+      </div>
+    </section>
 
-    <!-- TODO :
-      Expliquez comment réaliser une fosse pédologique et décrivez les horizons
-      observés (profondeur, couleur, texture, structure, racines), avec vos photos,
-      votre capsule vidéo et au moins un lien vers une ressource web fiable.
-      Le détail complet va dans docs/rapport-fosse.md.
-    -->
+    <section class="étape">
+      <h2>Les etapes de réalisation</h2>
+      <div class="contenuEtape">
+        <div class="listeEtape">
+          <ul>
+            <li>Choix de l'emplacement</li>
+            <li>Creusement de la fosse</li>
+            <li>Identification des horizons</li>
+            <li>Description des horizons</li>
+            <li>Prélèvement des échantillons</li>
+            <li>Interprétation du profil</li>
+          </ul>
+        </div>
+
+        <div class="imageFosse">
+
+        <article>
+          <img src="../images/fosse1.jpg" alt="Choix de l'emplacement de la fosse">
+
+          <h3>
+            On choisit l'emplacement de la fosse et
+            on délimite le périmètre à creuser.
+          </h3>
+        </article>
+
+        <article>
+          <img src="../images/fosse2.jpg" alt="Creusement de la fosse pédologique">
+
+          <h3>
+            On creuse la fosse jusqu'à une profondeur de 1,20 m.
+          </h3>
+        </article>
+
+        <article>
+          <img src="../images/fosse3.jpg" alt="Observation des horizons dans la fosse">
+
+          <h3>
+            On observe les différents horizons du sol
+            et on effectue des prélèvements.
+          </h3>
+        </article>
+
+      </div>
+      </div>
+
+
+      <section class="horizon">
+        <h2>
+          Identification et description des horizons
+        </h2>
+
+        <div class="contenuHorizon">
+          <div class="descriptionHorizon">
+
+            <h3>Horizon O — Organique</h3>
+
+            <p>
+              Débris végétaux et matière organique
+              en décomposition.
+            </p>
+
+
+            <h3>Horizon A — Surface</h3>
+
+            <p>
+              Horizon généralement riche en matière
+              organique et en racines.
+            </p>
+
+
+            <h3>Horizon E — Éluviation</h3>
+
+            <p>
+              Horizon appauvri en certains constituants,
+              souvent plus clair.
+            </p>
+
+
+            <h3>Horizon B — Subsurface</h3>
+
+            <p>
+              Horizon présentant des transformations
+              ou des accumulations d'argile, de fer
+              ou d'autres constituants.
+            </p>
+
+
+            <h3>Horizon C — Matériau parental</h3>
+
+            <p>
+              Matériau peu transformé par les processus
+              pédologiques.
+            </p>
+
+
+            <h3>Horizon R — Roche mère</h3>
+
+            <p>
+              Roche dure et continue.
+            </p>
+          </div>
+
+
+          <div class="imageHorizon">
+
+            <img src="../images\horisons.jpg" alt="Identification des différents horizons du sol">
+
+          </div>
+
+          <div class="videoFosse">
+
+            <video>
+              <source src="../videos\fossevideo.mp4" type="video/mp4">
+            </video>
+          </div>
+        </div>
+      </section>
+
+
+      <section class="liensUtiles">
+
+        <h2>Liens utiles</h2>
+
+        <a href="docs/tcs128_recherche.pdf" download>
+          tcs128_recherche.pdf
+        </a>
+
+      </section>
+
+      <div class="retourMenu">
+
+        <a href="#menu">Retour au menu</a>
+
+      </div>
+
   </main>
-
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+
+    <div class="logo">
+      <img src="../images/logo.png" alt="Logo CartoDrone">
+      <h2>Carto<span>Drone</span></h2>
+    </div>
+
+    <p>Brief 03</p>
+
+    <p>Décembre 2026</p>
+
+    <p>Alice AGBEKE</p>
+
   </footer>
+
 </body>
+
 </html>
