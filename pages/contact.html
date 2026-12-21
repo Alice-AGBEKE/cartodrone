@@ -1,43 +1,299 @@
+}
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Contactez l'auteur du projet CartoDrone pour une question ou une demande de conseil.">
-  <title>Contact — CartoDrone</title>
+
+  <meta name="description"
+    content="Contactez CartoDrone pour vos questions sur la cartographie agricole, la pédologie, les analyses du sol et les recommandations culturales.">
+
+  <title>Contact - CartoDrone</title>
+
   <link rel="stylesheet" href="../css/style.css">
+
   <script src="../js/script.js" defer></script>
 </head>
+
 <body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
+
+  <header id="menu">
+
+    <div class="logo">
+      <img src="../images/logo.png" alt="Logo CartoDrone">
+      <h2>Carto<span>Drone</span></h2>
+    </div>
+
+    <nav class="Menu">
+
       <ul>
         <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html">Cartographie</a></li>
-        <li><a href="fosse.html">Fosse pédologique</a></li>
-        <li><a href="analyses.html">Analyses du sol</a></li>
-        <li><a href="recommandation.html">Recommandation</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
-        <li><a href="contact.html" aria-current="page">Contact</a></li>
+        <li><a href="../cartographie.html">Cartographie</a></li>
+        <li><a href="../fosse.html">Pédologie</a></li>
+        <li><a href="../analyses.html">Analyse du sol</a></li>
+        <li><a href="../recommandation.html">Recommandation</a></li>
+        <li><a href="../a-propos.html">À propos</a></li>
+        <li><a href="../contact.html" aria-current="page">Contact</a></li>
       </ul>
+
     </nav>
+
   </header>
 
-  <main>
-    <h1>Contact</h1>
 
-    <!-- TODO :
-      Formulaire de contact amélioré : en plus du nom, de l'e-mail et du message,
-      ajoutez des champs utiles aux visiteurs (profil, objet de la demande,
-      culture concernée…). Chaque champ a son <label>. La validation et les
-      messages sont gérés en JavaScript (section FORMULAIRE DE CONTACT de js/script.js).
-    -->
+  <main class="pageContact">
+
+    <section class="banniereContact">
+
+      <img src="../images/contactBani.jpg"
+        alt="Ordinateur et casque devant une parcelle agricole survolée par un drone">
+
+      <div class="texteBanniere">
+
+        <p class="titreContact">CARTODRONE / CONTACT</p>
+
+        <h1>Écrivez-moi</h1>
+
+        <p>
+          Une question sur la cartographie, le sol
+          ou le choix d'une culture ?
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <div class="contenuContact">
+
+      <section class="formulaireContact">
+
+        <h2>Votre message</h2>
+
+        <p>
+          Les champs marqués d'un astérisque (*)
+          sont obligatoires.
+        </p>
+
+        <form id="formulaireContact" method="post" novalidate>
+
+          <div class="nomPrenom">
+
+            <div class="champContact">
+
+              <label for="nom">Nom *</label>
+
+              <input type="text" id="nom" name="nom" placeholder="Votre nom" autocomplete="family-name"
+                aria-describedby="erreurNom" required>
+
+              <small id="erreurNom" class="erreur"></small>
+
+            </div>
+
+
+            <div class="champContact">
+
+              <label for="prenom">Prénom *</label>
+
+              <input type="text" id="prenom" name="prenom" placeholder="Votre prénom" autocomplete="given-name"
+                aria-describedby="erreurPrenom" required>
+
+              <small id="erreurPrenom" class="erreur"></small>
+
+            </div>
+
+          </div>
+
+
+          <div class="champContact">
+
+            <label for="email">Adresse e-mail *</label>
+
+            <input type="email" id="email" name="email" placeholder="vous@exemple.fr" autocomplete="email"
+              aria-describedby="erreurEmail" required>
+
+            <small id="erreurEmail" class="erreur"></small>
+
+          </div>
+
+
+          <div class="profilObjet">
+
+            <div class="champContact">
+
+              <label for="profil">Profil</label>
+
+              <select id="profil" name="profil">
+
+                <option value="">Choisir un profil</option>
+                <option value="agriculteur">Agriculteur</option>
+                <option value="etudiant">Étudiant</option>
+                <option value="agronome">Agronome</option>
+                <option value="formateur">Formateur</option>
+                <option value="chercheur">Chercheur</option>
+                <option value="autre">Autre</option>
+
+              </select>
+
+            </div>
+
+
+            <div class="champContact">
+
+              <label for="objet">Objet de la demande *</label>
+
+              <select id="objet" name="objet" aria-describedby="erreurObjet" required>
+
+                <option value="">Choisir un sujet</option>
+                <option value="cartographie">Cartographie</option>
+                <option value="pedologie">Pédologie</option>
+                <option value="analyse">Analyse du sol</option>
+                <option value="recommandation">Recommandation</option>
+                <option value="information">Demande d'information</option>
+                <option value="autre">Autre</option>
+
+              </select>
+
+              <small id="erreurObjet" class="erreur"></small>
+
+            </div>
+
+          </div>
+
+
+          <div class="champContact">
+
+            <label for="message">Message *</label>
+
+            <textarea id="message" name="message" rows="6" placeholder="Décrivez votre question..."
+              aria-describedby="erreurMessage" required></textarea>
+
+            <small id="erreurMessage" class="erreur"></small>
+
+          </div>
+
+
+          <div class="boutonsContact">
+
+            <button type="submit" class="boutonEnvoyer">
+              Envoyer le message
+            </button>
+
+            <button type="reset" class="boutonEffacer">
+              Effacer les champs
+            </button>
+
+          </div>
+
+          <p id="messageConfirmation" role="status"></p>
+
+        </form>
+
+      </section>
+
+
+      <aside class="votreQuestion">
+
+        <h2>Votre question</h2>
+
+        <p>Quelques précisions utiles</p>
+
+
+        <article class="conseilContact">
+
+          <div class="titreConseil">
+
+            <span>01</span>
+
+            <h3>Cartographie</h3>
+
+          </div>
+
+          <p>
+            Indiquez la zone étudiée et
+            le logiciel utilisé.
+          </p>
+
+        </article>
+
+
+        <article class="conseilContact">
+
+          <div class="titreConseil">
+
+            <span>02</span>
+
+            <h3>Analyse du sol</h3>
+
+          </div>
+
+          <p>
+            Précisez la profondeur du prélèvement
+            et les unités de vos résultats.
+          </p>
+
+        </article>
+
+
+        <article class="conseilContact">
+
+          <div class="titreConseil">
+
+            <span>03</span>
+
+            <h3>Recommandation</h3>
+
+          </div>
+
+          <p>
+            Mentionnez la culture et la surface
+            de votre parcelle.
+          </p>
+
+        </article>
+
+
+        <div class="identiteContact">
+
+          <h3>Alice AGBEKE</h3>
+
+          <p>Digital Farming School</p>
+
+        </div>
+
+      </aside>
+
+    </div>
+
+
+    <div class="retourMenu">
+
+      <a href="../index.html">Retour à l'accueil</a>
+
+    </div>
+
   </main>
 
+
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+
+    <div class="logoFooter">
+
+      <img src="../images/logo.png" alt="Logo CartoDrone" width="80">
+
+      <h2>Carto<span>Drone</span></h2>
+
+    </div>
+
+    <p>Brief 03</p>
+
+    <p>Décembre 2026</p>
+
+    <p>Alice AGBEKE</p>
+
   </footer>
+
 </body>
+
 </html>

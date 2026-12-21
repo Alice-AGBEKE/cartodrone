@@ -1628,3 +1628,779 @@ capsuleVideo {
     background-color: var(--bordeaux);
     color: var(--blanc);
 }
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #0b0b0b;
+    padding: 20px 45px;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+footer .logoFooter {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+}
+
+footer .logoFooter img {
+    width: 80px;
+    height: 65px;
+    object-fit: contain;
+}
+
+footer .logoFooter h2 {
+    color: white;
+    font-size: 26px;
+    margin: 0;
+}
+
+footer .logoFooter span {
+    color: #ff7828;
+}
+
+footer p {
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    footer {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    footer .logoFooter {
+        flex-direction: row;
+    }
+
+    footer .logoFooter img {
+        width: 60px;
+        height: 50px;
+    }
+
+    footer .logoFooter h2 {
+        font-size: 22px;
+    }
+
+    footer p {
+        font-size: 15px;
+    }
+
+}
+
+/* A PROPOS*/
+
+:root{
+    --bordeaux: #850b2d;
+    --orange: #e96932;
+    --noir: #0c0c0c;
+    --blanc: #ffffff;
+    --beige: #faf6f2;
+    --roseClair: #f9dfdc;
+    --fondParcours: #f8efec;
+}
+
+.pageApropos{
+    width: 100%;
+    background-color: var(--blanc);
+    font-family: "Poppins", sans-serif;
+}
+
+
+
+.banniereApropos{
+    width: 100%;
+    height: 480px;
+    position: relative;
+}
+
+.banniereApropos img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.banniereApropos .texteBanniere{
+    position: absolute;
+    top: 50%;
+    left: 5%;
+    transform: translateY(-50%);
+    width: 55%;
+    color: var(--blanc);
+    background-color: transparent;
+    padding: 0;
+    text-align: left;
+}
+
+.banniereApropos .texteBanniere h1{
+    color: var(--blanc);
+    font-size: 52px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    line-height: 1.3;
+}
+
+.banniereApropos .texteBanniere p{
+    font-size: 25px;
+    color: var(--blanc);
+    line-height: 1.5;
+    max-width: 600px;
+}
+
+.banniereApropos .texteBanniere .formation{
+    color: #ffd58a;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+
+
+
+.monParcours{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    background-color: var(--fondParcours);
+    padding: 60px 5%;
+}
+
+.texteParcours{
+    width: 55%;
+}
+
+.texteParcours h2{
+    color: var(--bordeaux);
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.texteParcours h3{
+    color: var(--noir);
+    font-size: 22px;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.texteParcours p{
+    font-size: 18px;
+    color: var(--noir);
+    line-height: 1.7;
+    margin-bottom: 12px;
+    text-align: left;
+}
+
+.texteParcours h3:last-of-type{
+    color: var(--bordeaux);
+    font-size: 20px;
+    margin-top: 30px;
+    margin-bottom: 8px;
+}
+
+
+
+
+.imageParcours{
+    width: 40%;
+}
+
+.imageParcours img{
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+
+
+
+.apprentissage{
+    width: 100%;
+    background-color: var(--roseClair);
+    padding: 40px 5%;
+}
+
+.apprentissage h2{
+    color: var(--bordeaux);
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    text-align: left;
+}
+
+.listeApprentissage{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 50px;
+}
+
+.listeApprentissage article{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.titreApprentissage{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.titreApprentissage span{
+    background-color: var(--bordeaux);
+    color: var(--blanc);
+    font-size: 18px;
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 8px;
+}
+
+.titreApprentissage h3{
+    color: var(--bordeaux);
+    font-size: 23px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.listeApprentissage p{
+    font-size: 18px;
+    color: var(--noir);
+    line-height: 1.7;
+    text-align: left;
+}
+
+
+
+
+.sourcesCredits{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    background-color: var(--blanc);
+    padding: 50px 5% 20px;
+}
+
+.texteSources{
+    width: 65%;
+}
+
+.texteSources h2{
+    color: var(--bordeaux);
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.texteSources p{
+    color: var(--noir);
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 5px;
+}
+
+.texteSources a{
+    color: var(--bordeaux);
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+.texteSources a:hover{
+    color: var(--orange);
+}
+
+
+
+
+.boutonContact{
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.boutonContact a{
+    display: block;
+    width: 100%;
+    background-color: var(--bordeaux);
+    color: var(--blanc);
+    padding: 16px 30px;
+    border-radius: 35px;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: 600;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.boutonContact a:hover{
+    background-color: var(--orange);
+    color: var(--blanc);
+}
+
+
+
+
+.pageApropos .retourMenu{
+    display: flex;
+    justify-content: flex-end;
+    padding: 15px 5% 25px;
+    background-color: var(--blanc);
+}
+
+.pageApropos .retourMenu a{
+    color: var(--bordeaux);
+    background-color: var(--blanc);
+    border: 2px solid var(--bordeaux);
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 10px 18px;
+    transition: 0.3s;
+}
+
+.pageApropos .retourMenu a:hover{
+    background-color: var(--bordeaux);
+    color: var(--blanc);
+}
+
+
+
+.pageApropos + footer{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    background-color: var(--noir);
+    color: var(--blanc);
+    padding: 20px 5%;
+}
+
+.pageApropos + footer .logoFooter{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.pageApropos + footer .logoFooter img{
+    width: 90px;
+    height: 70px;
+    object-fit: contain;
+    display: block;
+}
+
+.pageApropos + footer .logoFooter h2{
+    color: var(--blanc);
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.pageApropos + footer .logoFooter span{
+    color: var(--orange);
+}
+
+.pageApropos + footer p{
+    color: var(--blanc);
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.pageContact{
+    width: 100%;
+    background-color: #f8efec;
+    font-family: "Poppins", sans-serif;
+}
+
+.banniereContact{
+    width: 100%;
+    height: 370px;
+    position: relative;
+}
+
+.banniereContact img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.banniereContact .texteBanniere{
+    position: absolute;
+    top: 50%;
+    left: 5%;
+    transform: translateY(-50%);
+    width: 45%;
+    background-color: transparent;
+    color: #ffffff;
+    padding: 0;
+    text-align: left;
+}
+
+.banniereContact .texteBanniere h1{
+    font-size: 55px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+.banniereContact .texteBanniere p{
+    font-size: 25px;
+    color: #ffffff;
+    line-height: 1.5;
+    max-width: 550px;
+}
+
+.banniereContact .texteBanniere .titreContact{
+    font-size: 17px;
+    font-weight: 600;
+    color: #ffd58a;
+    margin-bottom: 15px;
+}
+
+.contenuContact{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 60px;
+    padding: 45px 5% 20px;
+    align-items: stretch;
+}
+
+.formulaireContact{
+    background-color: #ffffff;
+    padding: 35px;
+    border-radius: 20px;
+    min-width: 0;
+}
+
+.formulaireContact h2{
+    color: #850b2d;
+    font-size: 36px;
+    font-weight: 700;
+    text-align: left;
+    margin-bottom: 5px;
+}
+
+.formulaireContact > p{
+    color: #0c0c0c;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+#formulaireContact{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.nomPrenom{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.profilObjet{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.champContact{
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    min-width: 0;
+}
+
+.champContact label{
+    font-size: 17px;
+    font-weight: 600;
+    color: #0c0c0c;
+}
+
+.champContact input{
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #b99da4;
+    border-radius: 9px;
+    background-color: #fff8f8;
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    color: #0c0c0c;
+}
+
+.champContact select{
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #b99da4;
+    border-radius: 9px;
+    background-color: #fff8f8;
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    color: #51494b;
+    cursor: pointer;
+}
+
+.champContact textarea{
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #b99da4;
+    border-radius: 9px;
+    background-color: #fff8f8;
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    color: #0c0c0c;
+    resize: vertical;
+    min-height: 130px;
+}
+
+.champContact input::placeholder{
+    color: #756a6c;
+}
+
+.champContact textarea::placeholder{
+    color: #756a6c;
+}
+
+.champContact input:focus,
+.champContact select:focus,
+.champContact textarea:focus{
+    outline: 2px solid #850b2d;
+    outline-offset: 2px;
+    background-color: #ffffff;
+}
+
+.boutonsContact{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-top: 15px;
+}
+
+.boutonEnvoyer{
+    background-color: #850b2d;
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    padding: 15px 45px;
+    border: none;
+    border-radius: 35px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.boutonEnvoyer:hover{
+    background-color: #a4113b;
+}
+
+.boutonEffacer{
+    background-color: transparent;
+    color: #850b2d;
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.boutonEffacer:hover{
+    text-decoration: underline;
+}
+
+.pageContact .erreur{
+    color: #c71919;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.pageContact .erreur:empty{
+    display: none;
+}
+
+.champContact .champErreur{
+    border: 2px solid #c71919;
+    background-color: #fff0f0;
+}
+
+.champContact .champValide{
+    border: 2px solid #238047;
+}
+
+#messageConfirmation{
+    color: #176b37;
+    background-color: #e4f5e8;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    text-align: center;
+}
+
+#messageConfirmation:empty{
+    display: none;
+}
+
+.votreQuestion{
+    display: flex;
+    flex-direction: column;
+    background-color: #f9dfdc;
+    border-radius: 20px;
+    padding: 35px;
+    min-width: 0;
+}
+
+.votreQuestion h2{
+    color: #850b2d;
+    font-size: 30px;
+    font-weight: 700;
+    text-align: left;
+    margin-bottom: 5px;
+}
+
+.votreQuestion > p{
+    font-size: 16px;
+    color: #0c0c0c;
+    margin-bottom: 30px;
+}
+
+.conseilContact{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.titreConseil{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.titreConseil span{
+    background-color: #850b2d;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 700;
+    padding: 7px 12px;
+    border-radius: 8px;
+}
+
+.titreConseil h3{
+    color: #850b2d;
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.conseilContact p{
+    font-size: 17px;
+    color: #0c0c0c;
+    line-height: 1.7;
+    text-align: left;
+}
+
+.identiteContact{
+    margin-top: auto;
+    border-top: 1px solid #c98b94;
+    padding-top: 25px;
+}
+
+.identiteContact h3{
+    color: #850b2d;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.identiteContact p{
+    font-size: 16px;
+    color: #0c0c0c;
+}
+
+.pageContact .retourMenu{
+    display: flex;
+    justify-content: flex-end;
+    padding: 10px 5% 25px;
+}
+
+.pageContact .retourMenu a{
+    background-color: #ffffff;
+    color: #850b2d;
+    border: 2px solid #850b2d;
+    padding: 9px 18px;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.pageContact .retourMenu a:hover{
+    background-color: #850b2d;
+    color: #ffffff;
+}
+
+.pageContact + footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    background-color: #0c0c0c;
+    color: #ffffff;
+    padding: 20px 5%;
+    gap: 25px;
+}
+
+.pageContact + footer .logoFooter{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+}
+
+.pageContact + footer .logoFooter img{
+    width: 90px;
+    height: 70px;
+    object-fit: contain;
+    display: block;
+}
+
+.pageContact + footer .logoFooter h2{
+    color: #ffffff;
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.pageContact + footer .logoFooter span{
+    color: #e96932;
+}
+
+.pageContact + footer p{
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0;
+}

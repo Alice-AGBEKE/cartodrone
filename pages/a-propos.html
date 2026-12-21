@@ -1,42 +1,274 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Le projet CartoDrone : contexte, auteur, partenaires, sources et crédits.">
-  <title>À propos — CartoDrone</title>
-  <link rel="stylesheet" href="../css/style.css">
-  <script src="../js/script.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta name="description"
+        content="Découvrez CartoDrone, un projet pédagogique réalisé par Alice AGBEKE dans le cadre de sa formation à la Digital Farming School.">
+
+    <title>À propos - CartoDrone</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <script src="../js/script.js" defer></script>
 </head>
+
 <body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html">Cartographie</a></li>
-        <li><a href="fosse.html">Fosse pédologique</a></li>
-        <li><a href="analyses.html">Analyses du sol</a></li>
-        <li><a href="recommandation.html">Recommandation</a></li>
-        <li><a href="a-propos.html" aria-current="page">À propos</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
 
-  <main>
-    <h1>À propos</h1>
+    <!-- Entête de la page -->
 
-    <!-- TODO :
-      Présentez-vous, le contexte du projet (formation, cours de pédologie),
-      les partenaires du terrain, les sources de vos données et les crédits
-      des images et des vidéos.
-    -->
-  </main>
+    <header id="menu">
 
-  <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
-  </footer>
+        <div class="logo">
+            <img src="../images/logo.png" alt="Logo CartoDrone">
+            <h2>Carto<span>Drone</span></h2>
+        </div>
+
+        <nav class="Menu">
+
+            <ul>
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="../cartographie.html">Cartographie</a></li>
+                <li><a href="../fosse.html">Pédologie</a></li>
+                <li><a href="../analyses.html">Analyse du sol</a></li>
+                <li><a href="../recommandation.html">Recommandation</a></li>
+                <li><a href="../a-propos.html" aria-current="page">À propos</a></li>
+                <li><a href="../contact.html">Contact</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <main class="pageApropos">
+
+
+        <section class="banniereApropos">
+
+            <img src="../images/baniereapropos.png"
+                alt="Drone survolant une parcelle agricole au coucher du soleil">
+
+            <div class="texteBanniere">
+
+                <p class="formation">
+                    DIGITAL FARMING SCHOOL / BRIEF 03
+                </p>
+
+                <h1>À propos de CartoDrone</h1>
+
+                <p>
+                    Comment passer d'une carte de parcelle
+                    au choix d'une culture ?
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <section class="monParcours">
+
+            <div class="texteParcours">
+
+                <h2>Mon parcours</h2>
+
+                <h3>Je m'appelle Alice AGBEKE.</h3>
+
+                <p>
+                    En reconversion professionnelle, j'étudie
+                    l'agriculture et les technologies numériques
+                    à la Digital Farming School.
+                </p>
+
+                <p>
+                    Avec CartoDrone, j'apprends à présenter
+                    les observations du terrain sur un site
+                    que je conçois et développe.
+                </p>
+
+                <p>
+                    Ce projet est réalisé dans le cadre du Brief 03.
+                    Il me permet de mettre en pratique mes connaissances
+                    en pédologie, en cartographie agricole et en
+                    développement web.
+                </p>
+
+                <h3>Mes outils</h3>
+
+                <p>
+                    Figma, QGIS, HTML, CSS et JavaScript.
+                </p>
+
+            </div>
+
+
+            <div class="imageParcours">
+
+                <img src="../images/Carteinpnord.png"
+                    alt="Carte de localisation du site Nord de l'INP-HB à Yamoussoukro">
+
+            </div>
+
+        </section>
+
+
+
+
+        <section class="apprentissage">
+
+            <h2>Ce que vous pouvez apprendre</h2>
+
+            <div class="listeApprentissage">
+
+                <article class="cartographier">
+
+                    <div class="titreApprentissage">
+
+                        <span>01</span>
+
+                        <h3>Cartographier</h3>
+
+                    </div>
+
+                    <p>
+                        Repérer une parcelle sur une carte
+                        et comprendre le rôle du GPS et du drone.
+                    </p>
+
+                </article>
+
+
+                <article class="observerSol">
+
+                    <div class="titreApprentissage">
+
+                        <span>02</span>
+
+                        <h3>Observer le sol</h3>
+
+                    </div>
+
+                    <p>
+                        Distinguer les couches du sol dans une
+                        fosse pédologique et interpréter
+                        les résultats des analyses.
+                    </p>
+
+                </article>
+
+
+                <article class="choisirCulture">
+
+                    <div class="titreApprentissage">
+
+                        <span>03</span>
+
+                        <h3>Choisir une culture</h3>
+
+                    </div>
+
+                    <p>
+                        Comparer les besoins d'une plante
+                        aux ressources du sol grâce à
+                        une simulation.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+        <section class="sourcesCredits">
+
+            <div class="texteSources">
+
+                <h2>Sources et crédits</h2>
+
+                <p>
+                    <strong>Conception et développement :</strong>
+                    Alice AGBEKE.
+                </p>
+
+                <p>
+                    <strong>Formation :</strong>
+                    Digital Farming School.
+                </p>
+
+                <p>
+                    <strong>Zone d'étude :</strong>
+                    INP-HB Nord, Yamoussoukro, Côte d'Ivoire.
+                </p>
+
+                <p>
+                    <strong>Fond de carte :</strong>
+                    © contributeurs
+                    <a href="https://www.openstreetmap.org/copyright">
+                        OpenStreetMap
+                    </a>.
+                </p>
+
+                <p>
+                    <strong>Données du sol :</strong>
+                    Données fictives utilisées dans le cadre
+                    d'une simulation pédagogique.
+                </p>
+
+                <p>
+                    <strong>Illustrations :</strong>
+                    Visuels de la maquette Figma CartoDrone
+                    et illustrations générées avec ChatGPT.
+                </p>
+
+
+            </div>
+
+
+            <div class="boutonContact">
+
+                <a href="contact.html">Me contacter</a>
+
+            </div>
+
+        </section>
+
+
+
+
+        <div class="retourMenu">
+
+            <a href="../index.html">Retour à l'accueil</a>
+
+        </div>
+
+    </main>
+
+
+
+    <footer>
+
+        <div class="logoFooter">
+
+            <img src="../images/logo.png"
+                alt="Logo CartoDrone"
+                width="80">
+
+            <h2>Carto<span>Drone</span></h2>
+
+        </div>
+
+        <p>Brief 03</p>
+
+        <p>Décembre 2026</p>
+
+        <p>Alice AGBEKE</p>
+
+    </footer>
+
 </body>
+
 </html>
+

@@ -1,14 +1,16 @@
 // =========================================================
-// CartoDrone — script.js
+// CARTODRONE - SCRIPT.JS
 // =========================================================
 
 
 // ===== MENU =====
 
-// La navigation actuelle utilise les liens HTML.
+// La navigation est réalisée avec les liens HTML.
 
 
-// ===== OUTIL DE RECOMMANDATION =====
+// =========================================================
+// OUTIL DE RECOMMANDATION
+// =========================================================
 
 
 // Je récupère les éléments du formulaire
@@ -19,7 +21,7 @@ const message = document.querySelector("#message");
 const btnAutreCulture = document.querySelector(".btnAutreCulture");
 
 
-// Je vérifie que je suis sur la page recommandation
+// Je vérifie que le formulaire existe sur la page
 
 if (formCulture && resultats && message) {
 
@@ -31,6 +33,7 @@ if (formCulture && resultats && message) {
     const rendementVise = document.querySelector("#rendementVise");
     const surfaceHa = document.querySelector("#surfaceHa");
     const sourceCulture = document.querySelector("#sourceCulture");
+    const totalSurface = document.querySelector("#totalSurface");
 
 
     // LES ELEMENTS DU PREMIER TABLEAU
@@ -60,15 +63,21 @@ if (formCulture && resultats && message) {
     resultats.hidden = true;
 
 
-    // Je recherche la culture choisie dans le tableau
+    // =====================================================
+    // RECHERCHER LA CULTURE SELECTIONNEE
+    // =====================================================
 
     function chercherCulture() {
 
-        const choix = document.querySelector('input[name="culture"]:checked');
+        const choix = document.querySelector(
+            'input[name="culture"]:checked'
+        );
 
         if (!choix) {
             return null;
         }
+
+        // Je parcours le tableau des cinq cultures
 
         for (let i = 0; i < besoinsCultures.length; i++) {
 
@@ -77,13 +86,17 @@ if (formCulture && resultats && message) {
                 return besoinsCultures[i];
 
             }
+
         }
 
         return null;
+
     }
 
 
-    // J'affiche les informations de la culture sélectionnée
+    // =====================================================
+    // AFFICHER LES INFORMATIONS DE LA CULTURE
+    // =====================================================
 
     function afficherCulture(culture) {
 
@@ -97,8 +110,12 @@ if (formCulture && resultats && message) {
 
         sourceCulture.textContent = culture.source;
 
-        document.querySelector("#totalSurface").textContent =
+        totalSurface.textContent =
             "Total pour " + analyseSol.surfaceHa + " ha (kg)";
+
+
+        // Je préviens l'utilisateur si les données
+        // doivent encore être vérifiées
 
         if (culture.aVerifier === true) {
 
@@ -110,9 +127,13 @@ if (formCulture && resultats && message) {
     }
 
 
-    // J'affiche le diagnostic avec une couleur adaptée
+    // =====================================================
+    // AFFICHER LE DIAGNOSTIC DE CHAQUE CRITERE
+    // =====================================================
 
     function afficherDiagnostic(element, condition) {
+
+        // Je supprime les anciennes couleurs
 
         element.classList.remove("favorable", "defavorable");
 
@@ -133,13 +154,20 @@ if (formCulture && resultats && message) {
     }
 
 
-    // Je vérifie si le pH du sol convient à la culture
+    // =====================================================
+    // VERIFIER LE PH DU SOL
+    // =====================================================
 
     function verifierPh(culture) {
 
         phSol.textContent = analyseSol.ph;
 
-        phCulture.textContent = culture.phMin + " à " + culture.phMax;
+        phCulture.textContent =
+            culture.phMin + " à " + culture.phMax;
+
+
+        // Le pH doit être compris entre le minimum
+        // et le maximum de la culture
 
         const phBon = analyseSol.ph >= culture.phMin &&
                       analyseSol.ph <= culture.phMax;
@@ -151,13 +179,19 @@ if (formCulture && resultats && message) {
     }
 
 
-    // Je vérifie si la texture du sol est adaptée
+    // =====================================================
+    // VERIFIER LA TEXTURE DU SOL
+    // =====================================================
 
     function verifierTexture(culture) {
 
         textureSol.textContent = analyseSol.texture;
 
         textureCulture.textContent = culture.textures.join(", ");
+
+
+        // Je vérifie si la texture du sol se trouve
+        // dans la liste des textures favorables
 
         const textureBonne =
             culture.textures.includes(analyseSol.texture);
@@ -169,7 +203,9 @@ if (formCulture && resultats && message) {
     }
 
 
-    // Je vérifie la quantité de matière organique
+    // =====================================================
+    // VERIFIER LA MATIERE ORGANIQUE
+    // =====================================================
 
     function verifierMatiere(culture) {
 
@@ -178,6 +214,10 @@ if (formCulture && resultats && message) {
 
         matiereCulture.textContent =
             "Minimum " + culture.matiereOrganiqueMin + " %";
+
+
+        // Je compare la matière organique du sol
+        // avec le minimum demandé par la culture
 
         const matiereBonne =
             analyseSol.matiereOrganique >= culture.matiereOrganiqueMin;
@@ -189,11 +229,14 @@ if (formCulture && resultats && message) {
     }
 
 
-    // Je calcule la quantité manquante
+    // =====================================================
+    // CALCULER LE DEFICIT
+    // =====================================================
 
     function calculerDeficit(besoin, sol) {
 
         let deficit = besoin - sol;
+
 
         // Si le sol contient suffisamment d'éléments,
         // la quantité manquante est égale à zéro
@@ -209,13 +252,21 @@ if (formCulture && resultats && message) {
     }
 
 
-    // Je remplis une ligne du deuxième tableau
+    // =====================================================
+    // REMPLIR LE DEUXIEME TABLEAU
+    // =====================================================
 
     function remplirTableau(element, sol, besoin) {
 
         const deficit = calculerDeficit(besoin, sol);
 
+
+        // Je calcule le déficit pour toute la parcelle
+
         const total = deficit * analyseSol.surfaceHa;
+
+
+        // J'affiche les résultats dans les cellules du tableau
 
         document.querySelector("#" + element + "Sol").textContent =
             sol.toFixed(2);
@@ -234,41 +285,55 @@ if (formCulture && resultats && message) {
     }
 
 
-    // Je convertis la matière organique en kg par hectare
+    // =====================================================
+    // CALCULER LA MATIERE ORGANIQUE EN KG/HA
+    // =====================================================
 
     function calculerMatiereOrganique(culture) {
 
-        // Je convertis les centimètres en mètres
+        // Je convertis la profondeur en mètres
 
         const profondeur = analyseSol.profondeurCm / 100;
 
+
         // Je calcule la masse de terre en tonnes
+        // pour un hectare
 
         const masseTerre =
             10000 * profondeur * analyseSol.densiteApparente;
 
+
         // Je convertis les tonnes en kilogrammes
 
         const masseTerreKg = masseTerre * 1000;
+
 
         // Je calcule la matière organique présente dans le sol
 
         const quantiteSol =
             masseTerreKg * analyseSol.matiereOrganique / 100;
 
+
         // Je calcule la quantité théorique recherchée
 
         const quantiteBesoin =
             masseTerreKg * culture.matiereOrganiqueMin / 100;
+
+
+        // Je remplis la ligne de la matière organique
 
         remplirTableau("mo", quantiteSol, quantiteBesoin);
 
     }
 
 
-    // Je calcule les déficits des éléments nutritifs
+    // =====================================================
+    // CALCULER LES APPORTS THEORIQUES
+    // =====================================================
 
     function calculerApports(culture) {
+
+        // Calcul de l'azote
 
         const deficitAzote = remplirTableau(
             "azote",
@@ -276,11 +341,17 @@ if (formCulture && resultats && message) {
             culture.azote
         );
 
+
+        // Calcul du phosphore
+
         const deficitPhosphore = remplirTableau(
             "phosphore",
             analyseSol.phosphore,
             culture.phosphore
         );
+
+
+        // Calcul du potassium
 
         const deficitPotassium = remplirTableau(
             "potassium",
@@ -288,29 +359,50 @@ if (formCulture && resultats && message) {
             culture.potassium
         );
 
+
+        // Calcul de la matière organique
+
         calculerMatiereOrganique(culture);
 
-        // Je vérifie si au moins un élément est insuffisant
 
-        if (deficitAzote > 0 ||
-            deficitPhosphore > 0 ||
-            deficitPotassium > 0) {
+        // Je crée un tableau pour enregistrer
+        // les éléments nutritifs insuffisants
 
-            return true;
+        const elementsManquants = [];
 
-        } else {
 
-            return false;
+        if (deficitAzote > 0) {
+
+            elementsManquants.push("azote");
 
         }
+
+        if (deficitPhosphore > 0) {
+
+            elementsManquants.push("phosphore");
+
+        }
+
+        if (deficitPotassium > 0) {
+
+            elementsManquants.push("potassium");
+
+        }
+
+        return elementsManquants;
 
     }
 
 
-    // J'affiche le résultat général de l'analyse
+    // =====================================================
+    // AFFICHER LE DIAGNOSTIC GENERAL
+    // =====================================================
 
     function afficherConclusion(phBon, textureBonne,
-        matiereBonne, manqueElement) {
+        matiereBonne, elementsManquants) {
+
+
+        // Je supprime les anciennes couleurs du diagnostic
 
         diagnosticGeneral.classList.remove(
             "possible",
@@ -319,56 +411,139 @@ if (formCulture && resultats && message) {
         );
 
 
-        // Cas 1 : le pH ou la texture ne convient pas
+        // Je prépare le commentaire du diagnostic
 
-        if (phBon === false || textureBonne === false) {
+        let commentaire = "";
+
+
+        // CAS 1 : LE PH ET LA TEXTURE SONT DEFAVORABLES
+
+        if (phBon === false && textureBonne === false) {
 
             titreDiagnostic.textContent =
                 "Culture déconseillée dans les conditions actuelles";
 
-            texteDiagnostic.textContent =
-                "Le pH ou la texture du sol ne correspond pas aux critères retenus pour cette culture.";
+            commentaire =
+                "Le pH et la texture du sol ne correspondent pas aux critères retenus pour cette culture.";
 
             diagnosticGeneral.classList.add("impossible");
 
         }
 
 
-        // Cas 2 : la culture nécessite des améliorations
+        // CAS 2 : LE PH EST DEFAVORABLE
 
-        else if (matiereBonne === false || manqueElement === true) {
+        else if (phBon === false) {
 
             titreDiagnostic.textContent =
-                "Culture possible sous conditions";
+                "Culture déconseillée dans les conditions actuelles";
 
-            texteDiagnostic.textContent =
-                "Le pH et la texture conviennent, mais certains éléments sont insuffisants. Consultez le tableau des apports théoriques.";
+            commentaire =
+                "La texture du sol est favorable, mais le pH ne correspond pas aux besoins de cette culture.";
+
+            diagnosticGeneral.classList.add("impossible");
+
+        }
+
+
+        // CAS 3 : LA TEXTURE EST DEFAVORABLE
+
+        else if (textureBonne === false) {
+
+            titreDiagnostic.textContent =
+                "Compatibilité du sol à vérifier";
+
+            commentaire =
+                "Le pH est favorable, mais la texture du sol ne figure pas parmi les textures privilégiées pour cette culture.";
 
             diagnosticGeneral.classList.add("condition");
 
         }
 
 
-        // Cas 3 : les conditions étudiées sont favorables
+        // CAS 4 : LA MATIERE ORGANIQUE EST INSUFFISANTE
+
+        else if (matiereBonne === false) {
+
+            titreDiagnostic.textContent =
+                "Culture possible sous conditions";
+
+            commentaire =
+                "Le pH et la texture du sol sont favorables.";
+
+            diagnosticGeneral.classList.add("condition");
+
+        }
+
+
+        // CAS 5 : CERTAINS ELEMENTS NUTRITIFS SONT INSUFFISANTS
+
+        else if (elementsManquants.length > 0) {
+
+            titreDiagnostic.textContent =
+                "Culture possible sous conditions";
+
+            commentaire =
+                "Le pH, la texture et la matière organique sont favorables.";
+
+            diagnosticGeneral.classList.add("condition");
+
+        }
+
+
+        // CAS 6 : TOUS LES CRITERES SONT FAVORABLES
 
         else {
 
             titreDiagnostic.textContent =
                 "Conditions favorables à la culture";
 
-            texteDiagnostic.textContent =
-                "Les caractéristiques du sol correspondent aux besoins étudiés de cette culture.";
+            commentaire =
+                "Tous les paramètres étudiés correspondent aux besoins de cette culture.";
 
             diagnosticGeneral.classList.add("possible");
 
         }
 
+
+        // Je précise si la matière organique est insuffisante
+
+        if (matiereBonne === false) {
+
+            commentaire +=
+                " La teneur en matière organique est insuffisante.";
+
+        }
+
+
+        // Je précise les éléments nutritifs manquants
+
+        if (elementsManquants.length > 0) {
+
+            commentaire +=
+                " Déficits théoriques en " +
+                elementsManquants.join(", ") + ".";
+
+            commentaire +=
+                " Consultez le tableau des apports théoriques.";
+
+        }
+
+
+        // J'affiche le commentaire complet
+
+        texteDiagnostic.textContent = commentaire;
+
     }
 
 
-    // Je vérifie que les données nécessaires sont disponibles
+    // =====================================================
+    // VERIFIER SI LES DONNEES SONT COMPLETES
+    // =====================================================
 
     function donneesCompletes(culture) {
+
+        // Je vérifie les données du sol
 
         if (analyseSol.surfaceHa === null ||
             analyseSol.profondeurCm === null ||
@@ -383,6 +558,20 @@ if (formCulture && resultats && message) {
             return false;
 
         }
+
+
+        // Je vérifie les dimensions de la parcelle
+
+        if (analyseSol.surfaceHa <= 0 ||
+            analyseSol.profondeurCm <= 0 ||
+            analyseSol.densiteApparente <= 0) {
+
+            return false;
+
+        }
+
+
+        // Je vérifie les besoins de la culture
 
         if (culture.phMin === null ||
             culture.phMax === null ||
@@ -402,7 +591,9 @@ if (formCulture && resultats && message) {
     }
 
 
+    // =====================================================
     // FONCTION PRINCIPALE
+    // =====================================================
 
     function analyserCulture(event) {
 
@@ -410,9 +601,15 @@ if (formCulture && resultats && message) {
 
         event.preventDefault();
 
+
+        // J'efface les anciens résultats
+
         message.textContent = "";
 
         resultats.hidden = true;
+
+
+        // Je récupère la culture sélectionnée
 
         const culture = chercherCulture();
 
@@ -429,12 +626,12 @@ if (formCulture && resultats && message) {
         }
 
 
-        // Je vérifie que les données sont renseignées
+        // Je vérifie que les données sont disponibles
 
         if (donneesCompletes(culture) === false) {
 
             message.textContent =
-                "Les données nécessaires à cette analyse sont incomplètes.";
+                "Les données nécessaires à cette analyse sont incomplètes ou invalides.";
 
             return;
 
@@ -455,9 +652,9 @@ if (formCulture && resultats && message) {
         const matiereBonne = verifierMatiere(culture);
 
 
-        // Je calcule les éléments manquants
+        // Je calcule les apports théoriques
 
-        const manqueElement = calculerApports(culture);
+        const elementsManquants = calculerApports(culture);
 
 
         // J'affiche le diagnostic général
@@ -466,7 +663,7 @@ if (formCulture && resultats && message) {
             phBon,
             textureBonne,
             matiereBonne,
-            manqueElement
+            elementsManquants
         );
 
 
@@ -474,12 +671,19 @@ if (formCulture && resultats && message) {
 
         resultats.hidden = false;
 
-        resultats.scrollIntoView();
+
+        // Je descends automatiquement vers les résultats
+
+        resultats.scrollIntoView({
+            behavior: "smooth"
+        });
 
     }
 
 
-    // Je cache les anciens résultats si la culture change
+    // =====================================================
+    // CACHER LES ANCIENS RESULTATS
+    // =====================================================
 
     function cacherResultats() {
 
@@ -490,7 +694,9 @@ if (formCulture && resultats && message) {
     }
 
 
+    // =====================================================
     // LES EVENEMENTS
+    // =====================================================
 
     formCulture.addEventListener("submit", analyserCulture);
 
@@ -506,5 +712,171 @@ if (formCulture && resultats && message) {
 }
 
 
-// ===== FORMULAIRE DE CONTACT =====
+// =========================================================
+// FORMULAIRE DE CONTACT
+// =========================================================
+const formulaireContact = document.querySelector("#formulaireContact");
+const nom = document.querySelector("#nom");
+const prenom = document.querySelector("#prenom");
+const email = document.querySelector("#email");
+const profil = document.querySelector("#profil");
+const objet = document.querySelector("#objet");
+/*const message = document.querySelector("#message");*/
 
+const erreurNom = document.querySelector("#erreurNom");
+const erreurPrenom = document.querySelector("#erreurPrenom");
+const erreurEmail = document.querySelector("#erreurEmail");
+const erreurObjet = document.querySelector("#erreurObjet");
+const erreurMessage = document.querySelector("#erreurMessage");
+
+const messageConfirmation = document.querySelector("#messageConfirmation");
+
+
+if (formulaireContact) {
+
+    function afficherErreur(champ, erreur, texte) {
+
+        erreur.textContent = texte;
+        champ.classList.add("champErreur");
+        champ.classList.remove("champValide");
+        champ.setAttribute("aria-invalid", "true");
+
+    }
+
+
+    function validerChamp(champ, erreur) {
+
+        erreur.textContent = "";
+        champ.classList.remove("champErreur");
+        champ.classList.add("champValide");
+        champ.setAttribute("aria-invalid", "false");
+
+    }
+
+
+    function verifierFormulaire(event) {
+
+        event.preventDefault();
+
+        let formulaireValide = true;
+
+        messageConfirmation.textContent = "";
+
+
+        if (nom.value.trim() === "") {
+
+            afficherErreur(nom, erreurNom, "Veuillez saisir votre nom.");
+            formulaireValide = false;
+
+        } else {
+
+            validerChamp(nom, erreurNom);
+
+        }
+
+
+        if (prenom.value.trim() === "") {
+
+            afficherErreur(prenom, erreurPrenom, "Veuillez saisir votre prénom.");
+            formulaireValide = false;
+
+        } else {
+
+            validerChamp(prenom, erreurPrenom);
+
+        }
+
+
+        if (email.value.trim() === "") {
+
+            afficherErreur(email, erreurEmail, "Veuillez saisir votre adresse e-mail.");
+            formulaireValide = false;
+
+        } else if (!email.validity.valid) {
+
+            afficherErreur(email, erreurEmail, "Votre adresse e-mail est invalide.");
+            formulaireValide = false;
+
+        } else {
+
+            validerChamp(email, erreurEmail);
+
+        }
+
+
+        if (objet.value === "") {
+
+            afficherErreur(objet, erreurObjet, "Veuillez choisir un sujet.");
+            formulaireValide = false;
+
+        } else {
+
+            validerChamp(objet, erreurObjet);
+
+        }
+
+
+        if (message.value.trim() === "") {
+
+            afficherErreur(message, erreurMessage, "Veuillez saisir votre message.");
+            formulaireValide = false;
+
+        } else if (message.value.trim().length < 10) {
+
+            afficherErreur(message, erreurMessage, "Votre message doit contenir au moins 10 caractères.");
+            formulaireValide = false;
+
+        } else {
+
+            validerChamp(message, erreurMessage);
+
+        }
+
+
+        if (formulaireValide === true) {
+
+            const prenomVisiteur = prenom.value.trim();
+
+            formulaireContact.reset();
+
+            messageConfirmation.textContent = "Merci " + prenomVisiteur +
+                " ! Votre formulaire est valide. Envoi simulé avec succès.";
+
+        } else {
+
+            const premierChampErreur = formulaireContact.querySelector(".champErreur");
+
+            premierChampErreur.focus();
+
+        }
+
+    }
+
+
+    function effacerFormulaire() {
+
+        erreurNom.textContent = "";
+        erreurPrenom.textContent = "";
+        erreurEmail.textContent = "";
+        erreurObjet.textContent = "";
+        erreurMessage.textContent = "";
+        messageConfirmation.textContent = "";
+
+        const champs = formulaireContact.querySelectorAll("input, select, textarea");
+
+        champs.forEach(function(champ) {
+
+            champ.classList.remove("champErreur");
+            champ.classList.remove("champValide");
+            champ.removeAttribute("aria-invalid");
+
+        });
+
+    }
+
+
+    formulaireContact.addEventListener("submit", verifierFormulaire);
+
+    formulaireContact.addEventListener("reset", effacerFormulaire);
+
+}
